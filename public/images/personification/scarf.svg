@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="450" fill="#EFF6FF"/>
+  <rect y="450" width="800" height="150" fill="#B45309"/>
+  <!-- Open sunlit window showing breeze -->
+  <rect x="75" y="60" width="235" height="250" rx="14" fill="#BAE6FD" stroke="#F8FAFC" stroke-width="10"/>
+  <path d="M 140 165 Q 250 130 350 165" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity="0.8"/>
+  <path d="M 170 215 Q 280 185 395 215" fill="none" stroke="#DBEAFE" stroke-width="6" stroke-linecap="round" opacity="0.8"/>
+  <!-- Wooden chair back -->
+  <g transform="translate(465 305)">
+    <rect x="-95" y="-110" width="26" height="310" rx="8" fill="#92400E"/>
+    <rect x="68" y="-110" width="26" height="310" rx="8" fill="#92400E"/>
+    <rect x="-95" y="-110" width="189" height="34" rx="8" fill="#B45309"/>
+    <rect x="-112" y="65" width="224" height="26" rx="8" fill="#D97706"/>
+    <!-- Striped purple & gold scarf fluttering horizontally in breeze -->
+    <path d="M -52 -118 Q 25 -132 105 -112 C 175 -95 215 -148 255 -116 C 210 -78 165 -68 95 -82 L -45 -72 Z" fill="#8B5CF6" stroke="#4C1D95" stroke-width="4"/>
+    <path d="M -42 -96 Q 28 -110 100 -94 C 155 -84 195 -120 228 -108" fill="none" stroke="#FBBF24" stroke-width="10" stroke-linecap="round"/>
+    <!-- Hanging tail -->
+    <path d="M -52 -112 L -56 42 L -20 42 L -16 -96 Z" fill="#7C3AED" stroke="#4C1D95" stroke-width="4"/>
+    <line x1="-56" y1="-15" x2="-16" y2="-15" stroke="#FBBF24" stroke-width="10"/>
+  </g>
+</svg>

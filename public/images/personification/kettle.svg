@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="kitchenWall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DBEAFE"/><stop offset="100%" stop-color="#FEF3C7"/>
+    </linearGradient>
+    <radialGradient id="kettleShine" cx="35%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#FDE047"/><stop offset="55%" stop-color="#F59E0B"/><stop offset="100%" stop-color="#B45309"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="445" fill="url(#kitchenWall)"/>
+  <!-- Stove top -->
+  <rect y="445" width="800" height="155" fill="#334155"/>
+  <rect x="235" y="432" width="330" height="20" rx="8" fill="#0F172A"/>
+  <!-- Glowing burner flames -->
+  <path d="M 285 436 Q 295 415 305 436 Q 315 412 325 436 Q 335 416 345 436" fill="#60A5FA"/>
+  <path d="M 455 436 Q 465 415 475 436 Q 485 412 495 436 Q 505 416 515 436" fill="#60A5FA"/>
+  <!-- Bright whistling steam clouds from spout -->
+  <g fill="#FFFFFF" opacity="0.9">
+    <circle cx="575" cy="215" r="22"/><circle cx="615" cy="175" r="32"/><circle cx="662" cy="135" r="40"/><circle cx="645" cy="88" r="26"/>
+  </g>
+  <!-- Whistling musical notes / breeze lines near steam -->
+  <path d="M 555 245 Q 585 225 572 195" fill="none" stroke="#FBBF24" stroke-width="5" stroke-linecap="round"/>
+  <!-- Stovetop Kettle -->
+  <g transform="translate(385 335)">
+    <!-- Curved dark handle -->
+    <path d="M -86 -72 C -145 -135 90 -165 80 -80" fill="none" stroke="#1E1B4B" stroke-width="22" stroke-linecap="round"/>
+    <!-- Spout pointing toward right -->
+    <path d="M 92 20 L 164 -68 L 182 -52 L 106 54 Z" fill="#F59E0B" stroke="#78350F" stroke-width="5"/>
+    <circle cx="174" cy="-60" r="14" fill="#DC2626"/>
+    <!-- Dome Body -->
+    <path d="M -128 96 C -132 -78 132 -78 128 96 Z" fill="url(#kettleShine)" stroke="#78350F" stroke-width="6"/>
+    <!-- Lid knob -->
+    <rect x="-42" y="-62" width="84" height="16" rx="8" fill="#7C3AED"/>
+    <circle cx="0" cy="-76" r="15" fill="#1E1B4B"/>
+  </g>
+</svg>

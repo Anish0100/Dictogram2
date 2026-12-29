@@ -1,0 +1,65 @@
+:root {
+  /* Core surfaces */
+  --bg-charcoal: #121014;
+  --bg-elevated: #19161e;
+  --glass-bg: rgba(255, 255, 255, 0.06);
+  --glass-bg-strong: rgba(18, 16, 22, 0.78);
+  --glass-bg-hover: rgba(255, 255, 255, 0.09);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --glass-border-strong: rgba(255, 255, 255, 0.18);
+
+  /* Brand accents */
+  --accent-purple: #8b5cf6;
+  --accent-purple-soft: #a78bfa;
+  --accent-purple-glow: rgba(139, 92, 246, 0.38);
+  --accent-amber: #f59e0b;
+  --accent-amber-soft: #fbbf24;
+  --accent-amber-glow: rgba(245, 158, 11, 0.28);
+
+  /* Luminous nav hover glow (recreating the electric glow on hovered menu rows) */
+  --nav-luminous-bg: linear-gradient(
+    90deg,
+    rgba(139, 92, 246, 0.42) 0%,
+    rgba(167, 139, 250, 0.26) 55%,
+    rgba(96, 165, 250, 0.24) 100%
+  );
+  --nav-luminous-shadow:
+    0 0 14px rgba(139, 92, 246, 0.72),
+    0 0 28px rgba(167, 139, 250, 0.48),
+    0 0 48px rgba(96, 165, 250, 0.26),
+    inset 0 0 12px rgba(245, 243, 255, 0.22);
+
+  /* Meaningful feedback colors */
+  --color-correct: #22c55e;
+  --color-correct-bg: rgba(34, 197, 94, 0.14);
+  --color-correct-border: rgba(34, 197, 94, 0.42);
+  --color-retry: #f59e0b;
+  --color-retry-bg: rgba(245, 158, 11, 0.14);
+  --color-retry-border: rgba(245, 158, 11, 0.45);
+  --color-wrong: #ef4444;
+  --color-wrong-bg: rgba(239, 68, 68, 0.14);
+  --color-wrong-border: rgba(239, 68, 68, 0.42);
+
+  /* Text colors */
+  --text-title: #f5f3ff;
+  --text-body: #c7c5d1;
+  --text-muted: #9894a8;
+
+  /* Typography */
+  --font-serif: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Radii & layout */
+  --radius-card: 20px;
+  --radius-md: 14px;
+  --radius-pill: 999px;
+  --pad-card: 16px;
+  --sidebar-collapsed: 76px;
+  --sidebar-expanded: 276px;
+  --mobile-nav-height: 72px;
+
+  /* Motion */
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 160ms;
+  --t-med: 280ms;
+}

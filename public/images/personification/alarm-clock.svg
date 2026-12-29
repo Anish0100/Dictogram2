@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="dawnSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#312E81"/>
+      <stop offset="55%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <linearGradient id="standWood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B45309"/>
+      <stop offset="100%" stop-color="#78350F"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="430" fill="url(#dawnSky)"/>
+  <circle cx="650" cy="145" r="56" fill="#FDE047" opacity="0.88"/>
+  <rect y="430" width="800" height="170" fill="url(#standWood)"/>
+  <ellipse cx="400" cy="482" rx="140" ry="22" fill="#451A03" opacity="0.45"/>
+  <!-- Twin-bell alarm clock -->
+  <g transform="translate(400 300)">
+    <!-- Legs -->
+    <line x1="-68" y1="115" x2="-92" y2="168" stroke="#475569" stroke-width="14" stroke-linecap="round"/>
+    <line x1="68" y1="115" x2="92" y2="168" stroke="#475569" stroke-width="14" stroke-linecap="round"/>
+    <!-- Twin bells -->
+    <path d="M -120 -95 A 48 48 0 0 1 -42 -135 L -80 -80 Z" fill="#FBBF24" stroke="#92400E" stroke-width="4"/>
+    <path d="M 120 -95 A 48 48 0 0 0 42 -135 L 80 -80 Z" fill="#FBBF24" stroke="#92400E" stroke-width="4"/>
+    <rect x="-12" y="-145" width="24" height="35" rx="6" fill="#94A3B8"/>
+    <circle cx="0" cy="-152" r="14" fill="#F59E0B"/>
+    <!-- Ringing vibration arcs -->
+    <path d="M -155 -118 Q -180 -80 -162 -44" fill="none" stroke="#FDE68A" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 155 -118 Q 180 -80 162 -44" fill="none" stroke="#FDE68A" stroke-width="6" stroke-linecap="round"/>
+    <!-- Outer case -->
+    <circle r="134" fill="#7C3AED" stroke="#4C1D95" stroke-width="8"/>
+    <circle r="110" fill="#FFFBEB" stroke="#DDD6FE" stroke-width="5"/>
+    <!-- Tick marks -->
+    <g stroke="#4C1D95" stroke-width="5" stroke-linecap="round">
+      <line x1="0" y1="-94" x2="0" y2="-80"/><line x1="0" y1="80" x2="0" y2="94"/>
+      <line x1="-94" y1="0" x2="-80" y2="0"/><line x1="80" y1="0" x2="94" y2="0"/>
+    </g>
+    <!-- 6:00 hands -->
+    <line x1="0" y1="0" x2="0" y2="76" stroke="#1E1B4B" stroke-width="8" stroke-linecap="round"/>
+    <line x1="0" y1="0" x2="0" y2="-82" stroke="#F59E0B" stroke-width="6" stroke-linecap="round"/>
+    <circle r="10" fill="#7C3AED"/>
+  </g>
+</svg>

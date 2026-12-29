@@ -1,0 +1,465 @@
+{
+  "id": "checkpoint-stage7-2023-p2",
+  "paper": 2,
+  "stage": "Stage 7",
+  "year": 2023,
+  "monthLabel": "2023",
+  "title": "Gullstruck Island by Frances Hardinge (Fiction)",
+  "sourceFiles": {
+    "insert": "fiction(insert).pdf",
+    "questions": "fiction(papertwo).pdf"
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "heading": "Text for Section A — An extract from Gullstruck Island by Frances Hardinge",
+      "subheading": "Gullstruck Island is inhabited by various tribes, including the Lost and the Lace.",
+      "text": "It was a burnished, cloudless day with a tug-of-war wind, a fine day for flying. And so Raglan Skein left his body neatly laid out on his bed, its breath as slow as sea swell, and took to the sky."
+    },
+    {
+      "id": "p2",
+      "text": "He took only his sight and hearing with him. There was no point in bringing those senses that would make him feel the chill of the sapphire-bright upper air or the giddiness of his rapid rise."
+    },
+    {
+      "id": "p3",
+      "text": "Like all Lost, he had been born with his senses loosely tethered to his body, like a hook on a fishing line. He could let them out, then reel them in and remember all the places his mind had visited meanwhile. Most Lost could move their senses independently, like snails' eyes on stalks. Indeed, a gifted Lost might be feeling the grass under their knees, tasting the peach in your hand, overhearing a conversation in the next village and smelling cooking in the next town, all while watching barracudas dapple and brisk around a shipwreck ten miles out to sea."
+    },
+    {
+      "id": "p4",
+      "text": "Raglan Skein, however, was doing nothing so whimsical*. He had to take his body on a difficult and possibly perilous journey the next day, and he was spying out the land. It was a relief to see the world plummet away from him so that everything became smaller. More manageable. Less dangerous."
+    },
+    {
+      "id": "p5",
+      "text": "Scattered around the isolated island of Gullstruck dozens of other minds would be adrift. Lost minds, occupied with the business of the island, keeping it functioning. Scrying for bandits in the jungles, tracing missing children on the rises, spotting sharks in the deeps, reading important trade notices and messages long distance. In fact, there might even be other Lost minds floating near him now, indiscernible to him as he was to them."
+    },
+    {
+      "id": "p6",
+      "text": "He veered towards the mountain ridge that ran along the western coast, seeing the individual peaks emerge from the fleece of clouds. One such peak stood a little proud of the rest, its coloration paler. It was Sorrow, the white volcano, sweet, pure and treacherous as snow. Skein gave her a wide berth and instead veered towards her husband, the King of Fans, the tallest middlemost mountain of the ridge, his cratered head forever lost in clouds. For now the King was docile and hazy with the heat, but he too was a volcano and of uncertain temper. The shimmering air above his slopes was flecked with the circling forms of eagles large enough to carry a child off in each claw. Villages on this coast expected to lose a couple of their number to the eagles each year."
+    },
+    {
+      "id": "p7",
+      "text": "But these eagles would have no interest in the little towns that sprawled below. As far as the great birds were concerned, the towns were just more animals, too vast and sluggish for them to bother with, scaled with slate and furred with palm thatch. The muddy roads were the veins, and bronze bells in white towers tolled out their slow, cold heartbeats."
+    },
+    {
+      "id": "p8",
+      "text": "For a moment Skein wished that he did not know that every town was really a thriving hive of bitter, biting two-legged animals, full of schemes and resentment and hidden treachery. Yet again the fear of betrayal gnawed at his mind."
+    },
+    {
+      "id": "p9",
+      "text": "We will talk to these people, the Lost Council had announced. We are too powerful for them to ignore us. Everything can be settled peacefully. Skein did not believe it. Three days more, and he would know if his shadowy suspicions had flesh to them."
+    },
+    {
+      "id": "p10",
+      "text": "There lay the road he would travel over the next few days. He scried it carefully. Even though he had left for the coast quietly and with haste, there was always a chance that news of his arrival had outstripped him, and that enemies lay in wait."
+    },
+    {
+      "id": "p11",
+      "text": "And it was no mean task, spying out ambushes and surprises on this coast of all coasts. Everything about it reeked of trickery and concealment. There were reefs beneath the water of the bay, betrayed only by the foam fringes on the far waves. The cliff-face itself was a labyrinth. Over centuries the creamy limestone had been hollowed and winnowed until it was a maze of tapering spires, peepholes and snub ridges like sleeping lions. So it was all along the west coast of the island, and it was this that had given the Coast of the Lace its name."
+    },
+    {
+      "id": "p12",
+      "text": "The tribe who lived here nowadays was also known as 'the Lace', and they too were full of ins and outs and twists and turns and sleeping lions pretending to be rocks. You never knew where you were with the Lace.",
+      "glossary": "*Glossary — whimsical: playful, amusing"
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "type": "mcq",
+      "questionText": "[Q1(a)] Look at lines 3–5 (Para 1). What figurative technique is used?",
+      "marks": 1,
+      "options": [
+        "simile",
+        "oxymoron",
+        "hyperbole",
+        "onomatopoeia"
+      ],
+      "acceptedAnswers": [
+        "simile"
+      ],
+      "explanation": "Mark scheme (1 mark): 'its breath as slow as sea swell' compares his breathing directly to the sea swell using 'as ... as', which is a simile.",
+      "hint": "Look at the comparison 'as slow as sea swell' in the second sentence of Paragraph 1.",
+      "evidenceLinks": [
+        {
+          "paragraphId": "p1",
+          "clueText": "its breath as slow as sea swell",
+          "note": "Uses 'as ... as' to compare his slow breathing to a sea swell."
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "type": "theory_writing",
+      "questionText": "[Q1(b)] Look at lines 3–5 (Para 1). The writer also uses sibilance. What effect does this create?",
+      "marks": 1,
+      "explanation": "Mark scheme (1 mark): The repeated 's' sounds ('slow as sea swell') echo the hush of gentle waves and steady breathing, creating a calm, soothing, rhythmic mood.",
+      "hint": "Say 'slow as sea swell' aloud and think about what sound it imitates.",
+      "modelAnswer": "The soft repeated 's' sounds mimic the steady, gentle sound of breathing and ocean waves ('slow as sea swell'), creating a peaceful, quiet atmosphere.",
+      "selfCheckPrompts": [
+        "Did you mention that the soft 's' sound echoes gentle breathing or sea waves?",
+        "Did you comment on the calm, peaceful, or soothing atmosphere created?"
+      ],
+      "evidenceLinks": [
+        {
+          "paragraphId": "p1",
+          "clueText": "its breath as slow as sea swell",
+          "note": "Sibilance in 'slow as sea swell' creates a quiet, rhythmic sound."
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "theory_writing",
+      "questionText": "[Q2] Look at lines 6–7 (Para 2). Why is there no point in Raglan Skein taking his sense of touch with him when he flies away?",
+      "marks": 1,
+      "explanation": "Mark scheme (1 mark): If he took touch/physical sensation, he would only feel the freezing chill of the high air and the dizzying giddiness of rising rapidly.",
+      "hint": "Check the second sentence of Paragraph 2 for the two unpleasant physical sensations he avoids.",
+      "modelAnswer": "He would only feel the freezing cold ('chill') of the upper air and feel dizzy ('giddiness') from rising so fast.",
+      "selfCheckPrompts": [
+        "Did you mention feeling the cold / chill of the high upper air?",
+        "Did you mention feeling dizzy / giddy from rising rapidly?"
+      ],
+      "evidenceLinks": [
+        {
+          "paragraphId": "p2",
+          "clueText": "feel the chill of the sapphire-bright upper air or the giddiness of his rapid rise.",
+          "note": "Explains the discomforts he avoids by leaving bodily touch behind."
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "short_text",
+      "questionText": "[Q3] Look at lines 8–13 (Para 3). What grammatical structure does the writer use at the beginning of the first sentence?",
+      "marks": 1,
+      "acceptedAnswers": [
+        "fronted adverbial",
+        "fronted adverbial phrase",
+        "adverbial phrase",
+        "prepositional phrase",
+        "adverbial"
+      ],
+      "explanation": "Mark scheme (1 mark): 'Like all Lost,' opens the sentence as a fronted adverbial / prepositional phrase (modifying how Raglan Skein had been born).",
+      "hint": "Look at the three-word opening phrase before the comma: 'Like all Lost,'.",
+      "evidenceLinks": [
+        {
+          "paragraphId": "p3",
+          "clueText": "Like all Lost, he had been born",
+          "note": "'Like all Lost,' is placed before the main clause as a fronted adverbial / prepositional phrase."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "type": "short_text",
+      "questionText": "[Q4] People from the Lost tribe are able to experience sensations from different locations all at the same time. Give one quotation from lines 8–13 (Para 3) that tells the reader how they do that.",
+      "marks": 1,
+      "acceptedAnswers": [
+        "move their senses independently",
+        "Most Lost could move their senses independently",
+        "like snails' eyes on stalks",
+        "Move their senses independently, like snails' eyes on stalks"
+      ],
+      "explanation": "Mark scheme (1 mark): Award 1 mark for quoting 'move their senses independently' (or 'Most Lost could move their senses independently' / 'like snails' eyes on stalks').",
+      "hint": "Look at sentence 3 of Paragraph 3 starting 'Most Lost...'.",
+      "evidenceLinks": [
+        {
+          "paragraphId": "p3",
+          "clueText": "Most Lost could move their senses independently, like snails' eyes on stalks.",
+          "note": "Explains how different senses can travel separately at the same time."
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "type": "theory_writing",
+      "questionText": "[Q5] The writer uses 'however' (line 14, Para 4) to introduce a contrast between the third and fourth paragraph. Explain what this contrast is.",
+      "marks": 2,
+      "explanation": "Mark scheme (2 marks): In Paragraph 3, other Lost use their drifting senses for playful, everyday pleasures (whimsical sensations like tasting peaches or smelling food), whereas in Paragraph 4 Raglan Skein has a serious, dangerous, practical mission to spy out his journey.",
+      "hint": "Compare what the gifted Lost in Paragraph 3 were doing with Raglan Skein's serious purpose in Paragraph 4.",
+      "modelAnswer": "In Paragraph 3, other Lost people send their senses out for fun/playful/light-hearted experiences (like tasting peaches or smelling cooking), whereas in Paragraph 4 Raglan Skein is on serious, dangerous business — scouting the route ahead for a perilous journey.",
+      "selfCheckPrompts": [
+        "Did you explain that in Para 3 other Lost explore playful, ordinary, or pleasant sensations?",
+        "Did you contrast that with Raglan Skein's serious or dangerous mission in Para 4?"
+      ],
+      "evidenceLinks": [
+        {
+          "paragraphId": "p3",
+          "clueText": "tasting the peach in your hand, overhearing a conversation in the next village",
+          "note": "Playful, everyday sensory pleasures described in Paragraph 3."
+        },
+        {
+          "paragraphId": "p4",
+          "clueText": "Raglan Skein, however, was doing nothing so whimsical*. He had to take his body on a difficult and possibly perilous journey",
+          "note": "Contrasts Skein's urgent, perilous scouting with whimsical wandering."
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "type": "short_text",
+      "questionText": "[Q6] Look at lines 18–22 (Para 5). People living on the island face dangers on and around the island. Give one example.",
+      "marks": 1,
+      "acceptedAnswers": [
+        "bandits",
+        "bandits in the jungles",
+        "sharks",
+        "sharks in the deeps",
+        "missing children",
+        "children going missing"
+      ],
+      "explanation": "Mark scheme (1 mark): Accept any clear danger mentioned in lines 18–22: 'bandits in the jungles', 'sharks in the deeps', or 'missing children on the rises'.",
+      "hint": "Read the third sentence of Paragraph 5 listing what the Lost minds are scrying and spotting.",
+      "evidenceLinks": [
+        {
+          "paragraphId": "p5",
+          "clueText": "Scrying for bandits in the jungles, tracing missing children on the rises, spotting sharks in the deeps",
+          "note": "Three concrete hazards faced by islanders."
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "type": "theory_writing",
+      "questionText": "[Q7(a)] Look at lines 23–31 (Para 6). Most of the paragraph is made up of complex and compound-complex sentences. Why?",
+      "marks": 1,
+      "explanation": "Mark scheme (1 mark): Longer, layered sentences allow the writer to pack in rich descriptive detail about the towering mountain ridge, the two volcanoes, and their looming dangers.",
+      "hint": "Think about what the writer is describing here (a vast mountain range and towering volcanoes) and how multi-clause sentences mirror scale and detail.",
+      "modelAnswer": "To provide detailed, layered description of the wide mountain landscape and volcanoes, reflecting their grand scale and building a sense of looming threat.",
+      "selfCheckPrompts": [
+        "Did you mention adding rich/detailed description of the mountains and volcanoes?",
+        "Did you note how longer sentences reflect the vastness, scale, or tension of the scene?"
+      ],
+      "evidenceLinks": [
+        {
+          "paragraphId": "p6",
+          "clueText": "instead veered towards her husband, the King of Fans, the tallest middlemost mountain of the ridge, his cratered head forever lost in clouds.",
+          "note": "Layered descriptive clauses build the imposing scale of the mountain ridge."
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "type": "multi_select",
+      "questionText": "[Q7(b)] Look at lines 23–31 (Para 6). The writer uses commas in this paragraph in two different ways. Tick two boxes.",
+      "marks": 2,
+      "options": [
+        "before direct speech",
+        "between subordinate clauses",
+        "before and after extra information",
+        "between items on a list",
+        "after a time adverbial"
+      ],
+      "acceptedAnswers": [
+        "before and after extra information",
+        "between items on a list"
+      ],
+      "explanation": "Mark scheme (2 marks): Award 1 mark each for 'before and after extra information' (e.g. ', the white volcano,' and ', the King of Fans,') and 'between items on a list' (e.g. 'sweet, pure and treacherous as snow').",
+      "hint": "Notice how extra descriptive phrases ('the white volcano', 'the King of Fans') are enclosed by pairs of commas, and spot the adjective list describing Sorrow.",
+      "evidenceLinks": [
+        {
+          "paragraphId": "p6",
+          "clueText": "It was Sorrow, the white volcano, sweet, pure and treacherous as snow.",
+          "note": "Pairs commas around extra information ('the white volcano') and separates list adjectives ('sweet, pure')."
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "type": "short_text",
+      "questionText": "[Q8] Look at lines 32–35 (Para 7). The eagles see the towns as living creatures. Give a quotation that tells the reader this.",
+      "marks": 1,
+      "acceptedAnswers": [
+        "the towns were just more animals",
+        "too vast and sluggish for them to bother with",
+        "scaled with slate and furred with palm thatch",
+        "The muddy roads were the veins",
+        "tolled out their slow, cold heartbeats"
+      ],
+      "explanation": "Mark scheme (1 mark): Accept any exact quotation comparing the towns to animals/bodies: 'the towns were just more animals', 'scaled with slate and furred with palm thatch', 'The muddy roads were the veins', or 'tolled out their slow, cold heartbeats'.",
+      "hint": "Look closely at sentences 2 and 3 of Paragraph 7.",
+      "evidenceLinks": [
+        {
+          "paragraphId": "p7",
+          "clueText": "the towns were just more animals, too vast and sluggish for them to bother with, scaled with slate and furred with palm thatch.",
+          "note": "Directly compares the towns to scaled and furred beasts."
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "type": "theory_writing",
+      "questionText": "[Q9(a)] Look at lines 39–44 (Para 9–10). Raglan Skein sets off on a journey the next day. What is the purpose of this journey?",
+      "marks": 1,
+      "explanation": "Mark scheme (1 mark): To meet/talk with the Coast people (the Lace) and try to settle differences peacefully on behalf of the Lost Council.",
+      "hint": "Look at the Lost Council's announcement in the opening sentences of Paragraph 9.",
+      "modelAnswer": "To meet and hold peace talks with the coastal people (the Lace) so that matters can be settled peacefully on behalf of the Lost Council.",
+      "selfCheckPrompts": [
+        "Did you mention meeting / talking with the people of the coast (the Lace) to settle things peacefully?"
+      ],
+      "evidenceLinks": [
+        {
+          "paragraphId": "p9",
+          "clueText": "We will talk to these people, the Lost Council had announced. We are too powerful for them to ignore us. Everything can be settled peacefully.",
+          "note": "States the official peaceful purpose of Skein's mission."
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "type": "short_text",
+      "questionText": "[Q9(b)] Look at lines 39–44 (Para 9–10). Give evidence from the text that tells the reader that Raglan Skein's journey will take longer by body than it has taken him by his senses.",
+      "marks": 1,
+      "acceptedAnswers": [
+        "Three days more",
+        "over the next few days",
+        "There lay the road he would travel over the next few days"
+      ],
+      "explanation": "Mark scheme (1 mark): Both 'Three days more' and 'over the next few days' show his physical journey will take several days, whereas his senses flew there rapidly.",
+      "hint": "Find the time phrases in Paragraph 9 or the first sentence of Paragraph 10.",
+      "evidenceLinks": [
+        {
+          "paragraphId": "p9",
+          "clueText": "Three days more, and he would know if his shadowy suspicions had flesh to them.",
+          "note": "Indicates three days of physical travel ahead."
+        },
+        {
+          "paragraphId": "p10",
+          "clueText": "There lay the road he would travel over the next few days.",
+          "note": "Shows the physical trip takes days."
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "type": "short_text",
+      "questionText": "[Q9(c)] Look at lines 39–44 (Para 9–10). Give a three-word phrase that means 'were hiding, ready to attack'.",
+      "marks": 1,
+      "acceptedAnswers": [
+        "lay in wait"
+      ],
+      "explanation": "Mark scheme (1 mark): 'lay in wait' is the three-word phrase meaning hiding in ambush ready to attack.",
+      "hint": "Check the final three words of Paragraph 10.",
+      "evidenceLinks": [
+        {
+          "paragraphId": "p10",
+          "clueText": "enemies lay in wait.",
+          "note": "'lay in wait' means hiding ready to ambush."
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "type": "short_text",
+      "questionText": "[Q10(a)] Look at lines 45–50 (Para 11). Give one three-word phrase that means 'a difficult job'.",
+      "marks": 1,
+      "acceptedAnswers": [
+        "no mean task"
+      ],
+      "explanation": "Mark scheme (1 mark): 'no mean task' means a difficult or demanding job.",
+      "hint": "Check the first sentence of Paragraph 11.",
+      "evidenceLinks": [
+        {
+          "paragraphId": "p11",
+          "clueText": "And it was no mean task",
+          "note": "Idiom meaning a tough, demanding undertaking."
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "type": "table_notes",
+      "questionText": "[Q10(b)] Look at lines 45–50 (Para 11). What are the main dangers for a person arriving on the Lace coast by boat? Give two ideas and support each with evidence from the text (example already given: 'you might be attacked' — 'ambushes and surprises / trickery and concealment').",
+      "marks": 4,
+      "structuredFields": [
+        {
+          "id": "danger-1",
+          "romanLabel": "i.",
+          "label": "First danger to a boat arrival (Idea 1 & Evidence 1)",
+          "inputsCount": 2,
+          "inputLabels": ["Idea 1 (own words)", "Evidence 1 (quote)"],
+          "selfCheckPrompt": "Did you identify hidden underwater reefs that could wreck/sink a boat, supported by 'reefs beneath the water of the bay, betrayed only by the foam fringes on the far waves'?",
+          "expectedNotes": "Idea: hidden rocks/reefs could wreck or damage your boat; Evidence: 'reefs beneath the water of the bay, betrayed only by the foam fringes'"
+        },
+        {
+          "id": "danger-2",
+          "romanLabel": "ii.",
+          "label": "Second danger to a boat arrival (Idea 2 & Evidence 2)",
+          "inputsCount": 2,
+          "inputLabels": ["Idea 2 (own words)", "Evidence 2 (quote)"],
+          "selfCheckPrompt": "Did you explain that the confusing cliffs make landing/navigating treacherous or let enemies spy/hide unseen, supported by 'The cliff-face itself was a labyrinth' or 'maze of tapering spires, peepholes and snub ridges like sleeping lions'?",
+          "expectedNotes": "Idea: steep/maze-like cliffs make navigation treacherous and hide watchers/snipers; Evidence: 'The cliff-face itself was a labyrinth' / 'maze of tapering spires, peepholes'"
+        }
+      ],
+      "explanation": "Mark scheme (4 marks): 1 mark for each valid distinct danger (beyond ambushes/attacks) + 1 mark for matching textual evidence from lines 45–50.",
+      "hint": "Look at the underwater hazard in sentence 3 and the cliff landscape in sentences 4–5 of Paragraph 11.",
+      "modelAnswer": "Idea 1: Your boat could hit hidden underwater rocks/reefs — Evidence 1: 'reefs beneath the water of the bay, betrayed only by the foam fringes'. Idea 2: The steep, confusing cliffs make landing or escaping difficult and hide watchers — Evidence 2: 'The cliff-face itself was a labyrinth' / 'a maze of tapering spires, peepholes and snub ridges like sleeping lions'.",
+      "evidenceLinks": [
+        {
+          "paragraphId": "p11",
+          "clueText": "reefs beneath the water of the bay, betrayed only by the foam fringes on the far waves.",
+          "note": "Hidden submerged reefs threaten approaching boats."
+        },
+        {
+          "paragraphId": "p11",
+          "clueText": "The cliff-face itself was a labyrinth. Over centuries the creamy limestone had been hollowed and winnowed until it was a maze of tapering spires, peepholes and snub ridges like sleeping lions.",
+          "note": "Maze-like hollowed cliffs conceal watchers and hinder landing."
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "type": "short_text",
+      "questionText": "[Q11(a)] Look at lines 51–53 (Para 12). 'Here' refers back to the previous paragraph. Give one more adverb that does this.",
+      "marks": 1,
+      "acceptedAnswers": [
+        "too",
+        "also"
+      ],
+      "explanation": "Mark scheme (1 mark): 'too' (and 'also') refers directly back to the previous paragraph — linking the Lace tribe's elusive character back to the maze-like Coast of the Lace.",
+      "hint": "Check the first sentence of Paragraph 12 for a short adverb near 'the Lace' that links them back to the coastline described in Paragraph 11.",
+      "evidenceLinks": [
+        {
+          "paragraphId": "p12",
+          "clueText": "was also known as 'the Lace', and they too were full of ins and outs",
+          "note": "'too' (and 'also') connects the people back to the Coast of the Lace in Paragraph 11."
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "type": "theory_writing",
+      "questionText": "[Q11(b)] Look at lines 51–53 (Para 12). What do you think the Lace people are like? Give two ideas and support each idea with evidence from the text.",
+      "marks": 4,
+      "explanation": "Mark scheme (4 marks): 1 mark per clear character idea + 1 mark per matching quotation from Paragraph 12 (up to 4 marks total).",
+      "hint": "Think about what 'ins and outs and twists and turns', 'sleeping lions pretending to be rocks', and 'You never knew where you were' suggest about their personality.",
+      "modelAnswer": "Idea 1: Deceptive / cunning / secretive — Evidence 1: 'full of ins and outs and twists and turns' (or 'sleeping lions pretending to be rocks'). Idea 2: Unpredictable / untrustworthy / dangerous beneath a calm appearance — Evidence 2: 'You never knew where you were with the Lace' (or 'sleeping lions pretending to be rocks').",
+      "selfCheckPrompts": [
+        "Did you give two distinct ideas about the Lace people's character (e.g. cunning/secretive, dangerous, unpredictable/untrustworthy)?",
+        "Did you support each idea with an exact quotation from Paragraph 12?"
+      ],
+      "evidenceLinks": [
+        {
+          "paragraphId": "p12",
+          "clueText": "they too were full of ins and outs and twists and turns and sleeping lions pretending to be rocks. You never knew where you were with the Lace.",
+          "note": "Suggests secrecy, deception, hidden danger, and unpredictability."
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "type": "theory_writing",
+      "questionText": "[Q12 — Section B: Writing] Raglan Skein arrives safely on the Coast of the Lace. Write what happens next. You could write about: how the Lace people treat him; whether his shadowy suspicions about the Lace people are correct; the outcome of their meeting.",
+      "marks": 25,
+      "explanation": "Mark scheme (25 marks total): Creation of texts (Wc: 5), Vocabulary and language (Wv: 3), Structure of texts (Ws: 7), Grammar and punctuation (Wg: 7), Word structure/spelling (Ww: 3).",
+      "hint": "Continue smoothly in third-person narrative matching the tense and atmosphere of the extract, developing tension between Raglan Skein and the Lace before reaching a clear resolution.",
+      "modelAnswer": "Assessed on the official Cambridge 25-mark fiction writing rubric: Creation of texts (Wc: 5) — vivid narrative continuation fitting the world and tension of the extract; Vocabulary (Wv: 3) — evocative descriptive/figurative language; Structure (Ws: 7) — well-paced paragraphs moving from arrival to confrontation and outcome; Grammar & punctuation (Wg: 7) — varied sentence structures and accurate speech/clause punctuation; Spelling (Ww: 3).",
+      "selfCheckPrompts": [
+        "Did you address how the Lace treat Raglan Skein, whether his suspicions prove true, and the meeting's outcome?",
+        "Did you use vivid narrative description and varied sentence structures across clear paragraphs?",
+        "Did you proofread your punctuation and spelling?"
+      ],
+      "evidenceLinks": []
+    }
+  ]
+}

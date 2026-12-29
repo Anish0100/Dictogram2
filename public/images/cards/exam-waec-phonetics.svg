@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#311f57"/>
+      <stop offset="100%" stop-color="#141022"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <circle cx="200" cy="150" r="95" fill="#8b5cf6" fill-opacity="0.16"/>
+  <!-- Soundwave Arcs -->
+  <path d="M126 110 Q96 150 126 190" stroke="#c4b5fd" stroke-width="4" stroke-linecap="round"/>
+  <path d="M104 92 Q62 150 104 208" stroke="#8b5cf6" stroke-width="3.5" stroke-linecap="round" stroke-opacity="0.7"/>
+  <path d="M274 110 Q304 150 274 190" stroke="#c4b5fd" stroke-width="4" stroke-linecap="round"/>
+  <path d="M296 92 Q338 150 296 208" stroke="#8b5cf6" stroke-width="3.5" stroke-linecap="round" stroke-opacity="0.7"/>
+  <!-- Golden Tuning Fork -->
+  <path d="M174 74 L174 148 Q174 174 200 174 Q226 174 226 148 L226 74" stroke="url(#gold)" stroke-width="10" stroke-linecap="round"/>
+  <line x1="200" y1="174" x2="200" y2="232" stroke="url(#gold)" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="200" cy="234" r="9" fill="url(#gold)"/>
+</svg>

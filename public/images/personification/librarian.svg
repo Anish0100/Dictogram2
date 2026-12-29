@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#F5F3FF"/>
+  <!-- Tall sunlit bookshelf backdrop -->
+  <rect x="45" y="45" width="710" height="510" rx="18" fill="#78350F" stroke="#451A03" stroke-width="8"/>
+  <rect x="70" y="70" width="660" height="125" fill="#451A03"/>
+  <rect x="70" y="218" width="660" height="125" fill="#451A03"/>
+  <rect x="70" y="366" width="660" height="150" fill="#451A03"/>
+  <!-- Books on top shelf -->
+  <g>
+    <rect x="90" y="92" width="28" height="102" rx="4" fill="#8B5CF6"/>
+    <rect x="122" y="102" width="24" height="92" rx="4" fill="#F59E0B"/>
+    <rect x="150" y="88" width="32" height="106" rx="4" fill="#10B981"/>
+    <rect x="615" y="92" width="28" height="102" rx="4" fill="#EC4899"/>
+    <rect x="647" y="100" width="30" height="94" rx="4" fill="#3B82F6"/>
+    <rect x="681" y="88" width="28" height="106" rx="4" fill="#FBBF24"/>
+  </g>
+  <!-- Kind Librarian Shushing with raised finger -->
+  <g transform="translate(400 335)">
+    <path d="M -85 88 L 85 88 L 106 230 L -106 230 Z" fill="#6D28D9" stroke="#C4B5FD" stroke-width="4"/>
+    <path d="M -40 88 L 0 135 L 40 88 Z" fill="#FDE68A"/>
+    <!-- Head & glasses -->
+    <circle cx="0" cy="-12" r="76" fill="#FDBA74"/>
+    <path d="M -78 -22 Q 0 -106 78 -22 Q 62 -62 0 -60 Q -62 -62 -78 -22 Z" fill="#475569"/>
+    <circle cx="0" cy="-98" r="24" fill="#475569"/>
+    <!-- Round spectacles -->
+    <circle cx="-26" cy="-12" r="20" fill="#EFF6FF" fill-opacity="0.45" stroke="#1E293B" stroke-width="5"/>
+    <circle cx="26" cy="-12" r="20" fill="#EFF6FF" fill-opacity="0.45" stroke="#1E293B" stroke-width="5"/>
+    <line x1="-6" y1="-12" x2="6" y2="-12" stroke="#1E293B" stroke-width="5"/>
+    <circle cx="-26" cy="-12" r="4" fill="#0F172A"/><circle cx="26" cy="-12" r="4" fill="#0F172A"/>
+    <!-- Quiet pursed mouth -->
+    <circle cx="0" cy="30" r="7" fill="#9A3412"/>
+    <!-- Vertical index finger held gently to lips ("shh") -->
+    <rect x="-10" y="18" width="20" height="72" rx="10" fill="#FDBA74" stroke="#9A3412" stroke-width="3"/>
+    <path d="M 10 85 Q 58 135 32 190" fill="none" stroke="#6D28D9" stroke-width="26" stroke-linecap="round"/>
+  </g>
+</svg>

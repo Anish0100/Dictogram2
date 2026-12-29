@@ -1,0 +1,570 @@
+{
+  "id": "checkpoint-stage7-2022-p1",
+  "paper": 1,
+  "stage": "Stage 7",
+  "year": 2022,
+  "monthLabel": "2022",
+  "title": "Great movie – 'City Lights' & Fame again (Non-Fiction)",
+  "sourceFiles": {
+    "insert": "English_Stage 7_01_INS_RP_AFP_tcm143-639954 (1).pdf",
+    "questions": "English_Stage 7_01_4RP_AFP_tcm143-639953 (1).pdf",
+    "markScheme": "English_Stage 7_01_MS_5RP_AFP_tcm143-639955 (1).pdf"
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "heading": "Text A",
+      "subheading": "Great movie – 'City Lights'",
+      "text": "If only one of Charlie Chaplin's films could be preserved, his black-and-white silent classic 'City Lights' (1931) should be it. 'City Lights' comes closest to representing the different aspects of his genius, as a film-maker and actor. It contains the slapstick comedy*, the sadness and, of course, The Little Tramp – the character played by Chaplin himself. At one time, The Little Tramp was said to be the most famous image on earth."
+    },
+    {
+      "id": "p2",
+      "text": "When he made 'City Lights', Chaplin was aware of the growing popularity of films with dialogue; he considered making a talkie but actually decided against it. Although the film has music and sound effects, it has no speech."
+    },
+    {
+      "id": "p3",
+      "text": "Speech was not how The Little Tramp expressed himself. He interacts with the world mostly through his actions, and is judged on his shabby appearance, which sets him apart. The Tramp is an outcast, an onlooker, a loner. In 'City Lights', his only encounters are with people who don't or can't see him: a millionaire who ignores him, and a blind flower girl."
+    },
+    {
+      "id": "p4",
+      "text": "That's what makes his relationship with the flower girl so heart-warming; does she accept and treasure him only because she can't see what he looks like? The last scene of 'City Lights' is deservedly famous as one of the great emotional moments in cinema history. The girl, whose sight has been restored, sees him now for the first time – but smiles at him anyway. She gives him a rose and some money, and accepts him for who he is."
+    },
+    {
+      "id": "p5",
+      "text": "Chaplin and other silent filmmakers were globally successful. Their films were shown everywhere – language was no barrier. I witnessed the widespread appeal of Chaplin's art in one of my most treasured experiences, as a movie-goer at the 1972 Venice film festival in Italy."
+    },
+    {
+      "id": "p6",
+      "text": "One night, the usually brightly lit St Mark's Square in Venice was darkened, and 'City Lights' was shown on a vast screen. The moment in the film that the flower girl recognises The Tramp, I heard much snuffling and blowing of noses around me; there wasn't a dry eye in the square. Then complete darkness fell, and a spotlight singled out a balcony overlooking the square. The real-life Charlie Chaplin walked forward and bowed. I've never heard such cheering in my life."
+    },
+    {
+      "id": "p7",
+      "text": "There was a time when Chaplin was considered to be the greatest popular artist of the 20th century, and his films were known to everyone. Having just viewed 'City Lights' again, I am still under its spell. Chaplin's gift was truly magical.",
+      "glossary": "*Glossary — slapstick comedy: a type of comedy where actors behave in silly ways, for instance by throwing things at each other"
+    },
+    {
+      "id": "p8",
+      "heading": "Text B",
+      "subheading": "Fame again. Was this the world's first film star?",
+      "text": "According to new research, the very first film star was a French slapstick comedian. Largely forgotten for decades, Max Linder was a handsome actor from the early silent era. He not only starred in films but also directed, wrote and produced them."
+    },
+    {
+      "id": "p9",
+      "text": "Dr Andrew Shail, a lecturer at Newcastle University, has identified the first time an actor was used to promote a film. He discovered a poster for the French film, Le Petit Jeune Homme*. Featuring Linder, it was released in Europe in September 1909. Linder was the first actor whose name became more important than the character he was playing. 'This makes Linder – as far as we can tell – the first film star anywhere,' says Shail. 'The effects of the decision can still be seen on posters and billboards around the world.'"
+    },
+    {
+      "id": "p10",
+      "text": "Linder was born Gabriel-Maximilien Leuville in 1883 in France. He was drawn to the stage and started working as an actor in 1901, before adopting the stage name Max Linder in 1905 – which is when he is thought to have made his movie debut playing bit parts."
+    },
+    {
+      "id": "p11",
+      "text": "There is a story that the producer Charles Pathé saw Linder on stage and sent him this note: \"In your eyes lies a fortune. Come and act in front of my cameras, and I will help make it.\" Linder did indeed have beautiful, soulful eyes, and his comedy was more romantic than much contemporary slapstick."
+    },
+    {
+      "id": "p12",
+      "text": "After becoming a star in Europe, Linder went to Hollywood, where he made a handful of films."
+    },
+    {
+      "id": "p13",
+      "text": "Linder was a major influence on Charlie Chaplin, who was arguably the biggest film star of all time, making his own screen debut in 1914. In fact, Chaplin once sent Linder a signed photograph addressed: \"To Max, the Professor, from his disciple, Charlie Chaplin.\"",
+      "glossary": "*Glossary — Translation of Le Petit Jeune Homme: The Little Young Man"
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "type": "mcq",
+      "questionText": "[Q1] Look at Text A, first paragraph (Para 1). What information is given in brackets ( () )?",
+      "marks": 1,
+      "options": [
+        "the year that Chaplin was born",
+        "the number of films Chaplin made",
+        "the year the film was released",
+        "the length of the film in minutes"
+      ],
+      "acceptedAnswers": [
+        "the year the film was released"
+      ],
+      "explanation": "Mark scheme (1 mark): '(1931)' gives the year the film 'City Lights' was released.",
+      "hint": "Look at the number inside brackets right after the film title 'City Lights' in Paragraph 1.",
+      "evidenceLinks": [
+        {
+          "paragraphId": "p1",
+          "clueText": "his black-and-white silent classic 'City Lights' (1931)",
+          "note": "The bracketed date (1931) immediately follows the film's title."
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "type": "short_text",
+      "questionText": "[Q2] Look at Text A, second paragraph (Para 2). Chaplin chose to make 'City Lights' a silent film. Give one word that tells the reader that the writer is surprised by this.",
+      "marks": 1,
+      "acceptedAnswers": [
+        "actually"
+      ],
+      "explanation": "Mark scheme (1 mark): 'actually' signals contrast and surprise that Chaplin turned down making a talkie.",
+      "hint": "Check the first sentence of Paragraph 2 for a single adverb showing contrast after 'but'.",
+      "evidenceLinks": [
+        {
+          "paragraphId": "p2",
+          "clueText": "he considered making a talkie but actually decided against it",
+          "note": "'actually' highlights the writer's surprise at his choice."
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "theory_writing",
+      "questionText": "[Q3(a)] Look at Text A, third paragraph (Para 3). Why does the writer begin the third paragraph with the word 'Speech'?",
+      "marks": 1,
+      "explanation": "Mark scheme (1 mark): It links Paragraph 3 directly back to the closing word 'speech' of Paragraph 2, emphasising the point further.",
+      "hint": "Compare the last word of Paragraph 2 with the first word of Paragraph 3.",
+      "modelAnswer": "To link the third paragraph back to the second paragraph ('speech' is the same as the last word of the second paragraph) and to emphasise the point more.",
+      "selfCheckPrompts": [
+        "Did you note that 'Speech' repeats the last word of Paragraph 2 to link the two paragraphs?",
+        "Did you mention that opening with 'Speech' emphasises the contrast?"
+      ],
+      "evidenceLinks": [
+        {
+          "paragraphId": "p2",
+          "clueText": "it has no speech.",
+          "note": "Final word of Paragraph 2."
+        },
+        {
+          "paragraphId": "p3",
+          "clueText": "Speech was not how The Little Tramp expressed himself.",
+          "note": "Opening word echoes Paragraph 2 to bridge and emphasise the contrast."
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "theory_writing",
+      "questionText": "[Q3(b)] Look at Text A, third paragraph (Para 3). How does the structure of the sentence 'The Tramp is an outcast, an onlooker, a loner.' emphasise the Tramp's character?",
+      "marks": 1,
+      "explanation": "Mark scheme (1 mark): Tripling — listing three similar nouns/phrases in a row emphasises the Tramp's isolation and loneliness.",
+      "hint": "Count the nouns describing the Tramp in that short sentence.",
+      "modelAnswer": "By using tripling (listing three words/nouns that mean the same thing), which emphasises the Tramp's character and his loneliness.",
+      "selfCheckPrompts": [
+        "Did you identify the rule of three / tripling (three nouns in a list)?",
+        "Did you explain that it emphasises his loneliness or isolation?"
+      ],
+      "evidenceLinks": [
+        {
+          "paragraphId": "p3",
+          "clueText": "The Tramp is an outcast, an onlooker, a loner.",
+          "note": "Three near-synonymous nouns reinforce his separation from society."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "type": "mcq",
+      "questionText": "[Q3(c)] Why does the writer use a colon ( : ) in the third paragraph of Text A (Para 3)?",
+      "marks": 1,
+      "options": [
+        "to give a reason",
+        "to introduce a list",
+        "to add emphasis",
+        "to introduce direct speech"
+      ],
+      "acceptedAnswers": [
+        "to introduce a list"
+      ],
+      "explanation": "Mark scheme (1 mark): The colon introduces the list of two people the Tramp encounters ('a millionaire who ignores him, and a blind flower girl').",
+      "hint": "Look at what follows the colon in the final sentence of Paragraph 3.",
+      "evidenceLinks": [
+        {
+          "paragraphId": "p3",
+          "clueText": "only encounters are with people who don't or can't see him: a millionaire who ignores him, and a blind flower girl.",
+          "note": "The colon introduces the list of people the Tramp meets."
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "type": "theory_writing",
+      "questionText": "[Q4(a)] Look at Text A, fourth paragraph (Para 4). The writer uses a question in the first sentence and answers it later. Why does the writer do this?",
+      "marks": 1,
+      "explanation": "Mark scheme (1 mark): To describe and emphasise the genuine, strong relationship between the flower girl and The Tramp, and to engage the reader's interest.",
+      "hint": "Look at how the ending of Paragraph 4 answers the question from the opening sentence.",
+      "modelAnswer": "To show and emphasise the genuine, strong relationship between the flower girl and The Tramp, and to engage the reader's interest.",
+      "selfCheckPrompts": [
+        "Did you mention highlighting/emphasising their genuine relationship?",
+        "Did you note how posing and answering a question engages reader interest?"
+      ],
+      "evidenceLinks": [
+        {
+          "paragraphId": "p4",
+          "clueText": "does she accept and treasure him only because she can't see what he looks like?",
+          "note": "Opening rhetorical question setting up the emotional payoff."
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "type": "theory_writing",
+      "questionText": "[Q4(b)] Why does the writer use the present tense in the last two sentences of the fourth paragraph (Para 4)?",
+      "marks": 1,
+      "explanation": "Mark scheme (1 mark): The writer uses the present tense because he is describing or summarising what happens in the plot of the film.",
+      "hint": "Think about what the last two sentences of Paragraph 4 are recounting.",
+      "modelAnswer": "Because he is describing or summarising the plot of the film / what happens in the film.",
+      "selfCheckPrompts": [
+        "Did you explain that present tense is used to summarise or describe what happens in the film's plot?"
+      ],
+      "evidenceLinks": [
+        {
+          "paragraphId": "p4",
+          "clueText": "sees him now for the first time – but smiles at him anyway. She gives him a rose and some money, and accepts him for who he is.",
+          "note": "Present-tense verbs ('sees', 'smiles', 'gives', 'accepts') recount the film scene."
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "type": "theory_writing",
+      "questionText": "[Q5] Look at Paragraphs 5 and 6 of Text A (Para 5–6). Give one way in which these lines are different from the previous two paragraphs.",
+      "marks": 1,
+      "explanation": "Mark scheme (1 mark): They are autobiographical / written in the first person ('I') about the writer's own past experience, rather than describing the film plot.",
+      "hint": "Notice which pronoun appears for the first time in Paragraphs 5 and 6 and the tense of the events.",
+      "modelAnswer": "They are autobiographical / about the writer's own experience / written in the first person, or they form a narrative about past events.",
+      "selfCheckPrompts": [
+        "Did you mention first-person / autobiographical experience OR narrative about past events?"
+      ],
+      "evidenceLinks": [
+        {
+          "paragraphId": "p5",
+          "clueText": "I witnessed the widespread appeal of Chaplin's art in one of my most treasured experiences",
+          "note": "First-person personal recount begins here."
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "type": "short_text",
+      "questionText": "[Q6] Look at the sixth paragraph of Text A (Para 6). How does the writer repeat the idea that the last scene of 'City Lights' is one of the most emotional moments in cinema history? Give one exact quotation from the paragraph.",
+      "marks": 1,
+      "acceptedAnswers": [
+        "snuffling and blowing of noses",
+        "I heard much snuffling and blowing of noses",
+        "there wasn't a dry eye",
+        "there wasn't a dry eye in the square",
+        "I heard much snuffling and blowing of noses; there wasn't a dry eye in the square",
+        "(I heard much) snuffling and blowing of noses / there wasn't a dry eye (in the square)"
+      ],
+      "explanation": "Mark scheme (1 mark): Award 1 mark for quoting '(I heard much) snuffling and blowing of noses' or 'there wasn't a dry eye (in the square)'.",
+      "hint": "Find the audience's emotional reaction in sentence 2 of Paragraph 6.",
+      "evidenceLinks": [
+        {
+          "paragraphId": "p6",
+          "clueText": "I heard much snuffling and blowing of noses around me; there wasn't a dry eye in the square.",
+          "note": "Shows the crowd crying at the final scene."
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "type": "theory_writing",
+      "questionText": "[Q7] The writer suggests that Chaplin's films are no longer popular. Explain why you think this has happened and support your answer with one quotation from Text A.",
+      "marks": 2,
+      "explanation": "Mark scheme (2 marks): 1 mark for a valid explanation + 1 mark for a matching quotation (e.g., audiences expect colour/speech, Chaplin is no longer well-known, or viewers prefer their own language).",
+      "hint": "Pair a reason why modern audiences might overlook silent films with an exact quote from Text A.",
+      "modelAnswer": "Explanation + quotation (1+1 marks), e.g.: People nowadays expect films in colour ('black-and-white'); audiences expect speech ('silent classic' / 'growing popularity of films with dialogue'); Chaplin is no longer well-known ('Chaplin was considered to be the greatest popular artist of the 20th century'); or viewers prefer films in their own language ('language was no barrier').",
+      "selfCheckPrompts": [
+        "Did you give a clear explanation (colour, dialogue/sound, fame, or language)?",
+        "Did you support that exact explanation with a direct quotation from Text A?"
+      ],
+      "evidenceLinks": [
+        {
+          "paragraphId": "p1",
+          "clueText": "his black-and-white silent classic 'City Lights' (1931)",
+          "note": "Evidence that the film is silent and black-and-white."
+        },
+        {
+          "paragraphId": "p7",
+          "clueText": "There was a time when Chaplin was considered to be the greatest popular artist of the 20th century",
+          "note": "Past tense implies his fame has faded over time."
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "type": "short_text",
+      "questionText": "[Q8] 'City Lights' is one of the writer's favourite films. Give one exact quotation from Text A that shows this.",
+      "marks": 1,
+      "acceptedAnswers": [
+        "If only one of Charlie Chaplin's films could be preserved",
+        "deservedly famous as one of the great emotional moments in cinema history",
+        "one of my most treasured experiences, as a movie-goer",
+        "one of my most treasured experiences as a movie-goer",
+        "I am still under its spell",
+        "Chaplin's gift was truly magical"
+      ],
+      "explanation": "Mark scheme (1 mark): Acceptable quotes include 'If only one of Charlie Chaplin's films could be preserved', 'deservedly famous as one of the great emotional moments in cinema history', 'one of my most treasured experiences, as a movie-goer', or 'I am still under its spell'.",
+      "hint": "Look in the opening line (Para 1), Para 5, or the closing paragraph (Para 7) for personal praise.",
+      "evidenceLinks": [
+        {
+          "paragraphId": "p1",
+          "clueText": "If only one of Charlie Chaplin's films could be preserved",
+          "note": "Strong personal endorsement in the opening line."
+        },
+        {
+          "paragraphId": "p7",
+          "clueText": "I am still under its spell.",
+          "note": "Shows lasting affection for the film."
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "type": "short_text",
+      "questionText": "[Q9] Look at Text B, first paragraph (Para 8). The headline suggests that it took a long time for Linder to be rediscovered. Quote the phrase from this paragraph that reinforces this idea.",
+      "marks": 1,
+      "acceptedAnswers": [
+        "largely forgotten for decades",
+        "forgotten for decades"
+      ],
+      "explanation": "Mark scheme (1 mark): Award 1 mark for '(largely) forgotten for decades'.",
+      "hint": "Look at the opening phrase of the second sentence in Text B (Para 8).",
+      "evidenceLinks": [
+        {
+          "paragraphId": "p8",
+          "clueText": "Largely forgotten for decades",
+          "note": "Reinforces how long Max Linder remained overlooked."
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "type": "short_text",
+      "questionText": "[Q10] Look at Text B, second paragraph (Para 9). The message of the subheadline ('Was this the world's first film star?') suggests uncertainty. Give one phrase from this paragraph that supports this.",
+      "marks": 1,
+      "acceptedAnswers": [
+        "as far as we can tell",
+        "as far as we can tell - the first film star anywhere",
+        "as far as we can tell – the first film star anywhere"
+      ],
+      "explanation": "Mark scheme (1 mark): 'as far as we can tell' expresses caution and uncertainty.",
+      "hint": "Check Dr Andrew Shail's quoted sentence inside Text B's second paragraph (Para 9).",
+      "evidenceLinks": [
+        {
+          "paragraphId": "p9",
+          "clueText": "as far as we can tell",
+          "note": "Qualifies the claim with scholarly uncertainty."
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "type": "short_text",
+      "questionText": "[Q11] Look at Text B, third paragraph (Para 10). Give one phrase which means 'small and unimportant acting roles'.",
+      "marks": 1,
+      "acceptedAnswers": [
+        "bit parts"
+      ],
+      "explanation": "Mark scheme (1 mark): 'bit parts' refers to minor, brief acting roles.",
+      "hint": "Look at the very end of Paragraph 10.",
+      "evidenceLinks": [
+        {
+          "paragraphId": "p10",
+          "clueText": "playing bit parts",
+          "note": "'bit parts' means small, minor acting roles."
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "type": "mcq",
+      "questionText": "[Q12] Look at the phrase 'In your eyes lies a fortune' in Text B's fourth paragraph (Para 11). What literary technique is this an example of?",
+      "marks": 1,
+      "options": [
+        "simile",
+        "metaphor",
+        "alliteration",
+        "oxymoron"
+      ],
+      "acceptedAnswers": [
+        "metaphor"
+      ],
+      "explanation": "Mark scheme (1 mark): It is a metaphor — comparing the expressive appeal of Linder's eyes directly to future wealth/success without using 'like' or 'as'.",
+      "hint": "Notice whether the comparison uses 'like' or 'as' (simile) or speaks directly as if wealth literally sits in his eyes.",
+      "evidenceLinks": [
+        {
+          "paragraphId": "p11",
+          "clueText": "In your eyes lies a fortune.",
+          "note": "Direct figurative comparison equating his eyes with success/wealth."
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "type": "multi_select",
+      "questionText": "[Q13] Look at Text B, final paragraph (Para 13). Which TWO words does Charlie Chaplin use to say that Max Linder taught him a lot?",
+      "marks": 2,
+      "options": [
+        "Professor",
+        "major",
+        "disciple",
+        "influence"
+      ],
+      "acceptedAnswers": [
+        "Professor",
+        "disciple"
+      ],
+      "explanation": "Mark scheme (2 marks): 'Professor' and 'disciple'. Note from mark scheme: do NOT accept 'major influence' as those were the article writer's words, not Charlie Chaplin's own words.",
+      "hint": "Check the exact words inside Charlie Chaplin's signed message in quotation marks (Para 13).",
+      "evidenceLinks": [
+        {
+          "paragraphId": "p13",
+          "clueText": "\"To Max, the Professor, from his disciple, Charlie Chaplin.\"",
+          "note": "Chaplin calls Max 'Professor' and himself 'disciple'."
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "type": "theory_writing",
+      "questionText": "[Q14] Look at Text A and Text B. What do you think both writers have in common? Give one piece of evidence from Text B to support your answer.",
+      "marks": 2,
+      "explanation": "Mark scheme (2 marks): 1 mark for identifying a common interest (early/silent cinema, romantic comedies, or admiration for Charlie Chaplin) + 1 mark for an accurate quote from Text B.",
+      "hint": "Think about the topic or filmmakers both articles celebrate, then quote Text B.",
+      "modelAnswer": "Common interest + Text B evidence (1+1 marks): both are interested in early/silent films ('the very first film star' / 'the early silent era'); both enjoy romantic comedies ('his comedy was more romantic'); or both admire Charlie Chaplin ('arguably the biggest film star of all time').",
+      "selfCheckPrompts": [
+        "Did you identify something both writers clearly share (silent film history, romantic comedy, or admiration for Chaplin)?",
+        "Did you include an exact piece of supporting evidence from Text B?"
+      ],
+      "evidenceLinks": [
+        {
+          "paragraphId": "p8",
+          "clueText": "the very first film star was a French slapstick comedian",
+          "note": "Shared focus on early silent slapstick cinema."
+        },
+        {
+          "paragraphId": "p13",
+          "clueText": "arguably the biggest film star of all time",
+          "note": "Shows admiration for Charlie Chaplin."
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "type": "table_notes",
+      "questionText": "[Q15(a)] You are going to write a brief biography of Max Linder. Use the subsections below to make notes from Text B:",
+      "marks": 3,
+      "structuredFields": [
+        {
+          "id": "birth",
+          "romanLabel": "i.",
+          "label": "Date and Place of Birth",
+          "inputsCount": 1,
+          "inputLabels": ["Date & place"],
+          "selfCheckPrompt": "Did you include 1883 and France?",
+          "expectedNotes": "1883, France"
+        },
+        {
+          "id": "events",
+          "romanLabel": "ii.",
+          "label": "Events in his life (1901, 1905, 1909)",
+          "inputsCount": 3,
+          "inputLabels": ["1901", "1905", "1909"],
+          "selfCheckPrompt": "Did you note 1901 (stage actor), 1905 (Max Linder / movie debut), and 1909 (Le Petit Jeune Homme poster)?",
+          "expectedNotes": "1901: started work as an actor; 1905: changed name to Max Linder / movie debut; 1909: featured in poster for Le Petit Jeune Homme"
+        },
+        {
+          "id": "actor-type",
+          "romanLabel": "iii.",
+          "label": "Type of actor",
+          "inputsCount": 1,
+          "inputLabels": ["Type of comedy/actor"],
+          "selfCheckPrompt": "Did you mention comedian (romantic / slapstick comedian)?",
+          "expectedNotes": "(romantic / slapstick) comedian"
+        },
+        {
+          "id": "feature",
+          "romanLabel": "iv.",
+          "label": "Distinctive physical feature",
+          "inputsCount": 1,
+          "inputLabels": ["Distinctive feature"],
+          "selfCheckPrompt": "Did you mention his (beautiful, soulful) eyes?",
+          "expectedNotes": "(beautiful, soulful) eyes"
+        },
+        {
+          "id": "locations",
+          "romanLabel": "v.",
+          "label": "Where he acted in films",
+          "inputsCount": 2,
+          "inputLabels": ["Location 1", "Location 2"],
+          "selfCheckPrompt": "Did you list both France / Europe and Hollywood / the USA?",
+          "expectedNotes": "France / Europe; Hollywood / the USA"
+        },
+        {
+          "id": "other-roles",
+          "romanLabel": "vi.",
+          "label": "Roles in film-making other than acting",
+          "inputsCount": 3,
+          "inputLabels": ["Role 1", "Role 2", "Role 3"],
+          "selfCheckPrompt": "Did you list directed, wrote, and produced?",
+          "expectedNotes": "directed; wrote; produced"
+        }
+      ],
+      "explanation": "Mark scheme (3 marks): 3 marks for 9–11 correct facts, 2 marks for 6–8, 1 mark for 2–5 facts across all six sections.",
+      "hint": "Scan Text B Paragraphs 8–12 (Para 8–12) for the dates 1883, 1901, 1905, and 1909, plus his roles and locations.",
+      "modelAnswer": "Date & Place of Birth: 1883, France | Events: 1901 – started work as an actor; 1905 – changed his name to Max Linder / made movie debut; 1909 – featured on poster for Le Petit Jeune Homme | Type of actor: (romantic/slapstick) comedian | Physical feature: (beautiful, soulful) eyes | Where he acted: France/Europe; Hollywood/USA | Other roles: directed, wrote, produced.",
+      "evidenceLinks": [
+        {
+          "paragraphId": "p8",
+          "clueText": "directed, wrote and produced them",
+          "note": "Three non-acting film roles."
+        },
+        {
+          "paragraphId": "p10",
+          "clueText": "born Gabriel-Maximilien Leuville in 1883 in France. He was drawn to the stage and started working as an actor in 1901, before adopting the stage name Max Linder in 1905",
+          "note": "Birth and key career dates (1901, 1905)."
+        },
+        {
+          "paragraphId": "p11",
+          "clueText": "beautiful, soulful eyes, and his comedy was more romantic",
+          "note": "Physical feature and comedy style."
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "type": "theory_writing",
+      "questionText": "[Q15(b)] Using your notes from Q15(a), write a coherent summary describing the life of Max Linder in up to 50 words. Use your own words as much as possible.",
+      "marks": 2,
+      "explanation": "Mark scheme (2 marks): 2 marks for a cohesive summary integrating main points within 50 words; maximum 1 mark if over 50 words.",
+      "hint": "Join his birth, key dates, acting style, locations, and off-screen roles into smooth sentences in 50 words or fewer.",
+      "modelAnswer": "Born in 1883 in France, Max Linder became a stage actor in 1901. In 1905 he started acting in films, starring in Le Petit Jeune Homme in 1909. Known for his beautiful eyes, Max acted in romantic comedies in France and Hollywood, and was also a writer, director and producer.",
+      "selfCheckPrompts": [],
+      "evidenceLinks": [
+        {
+          "paragraphId": "p9",
+          "clueText": "released in Europe in September 1909",
+          "note": "1909 breakthrough poster date."
+        },
+        {
+          "paragraphId": "p12",
+          "clueText": "After becoming a star in Europe, Linder went to Hollywood",
+          "note": "International career trajectory."
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "type": "theory_writing",
+      "questionText": "[Q16 — Section B: Writing] Imagine that a famous person recently visited your school. Write an article about the visit for your school magazine. Include who they are and why they are well-known, the purpose of their visit (performance, workshop, demonstration, or speech), and what you admired or learnt.",
+      "marks": 25,
+      "explanation": "Mark scheme (25 marks total): Creation of texts (Wc: 5), Vocabulary and language (Wv: 3), Structure of texts (Ws: 7), Grammar and punctuation (Wg: 7), Word structure/spelling (Ww: 3).",
+      "hint": "Plan your headline, engaging opening, clear paragraphs covering who visited, what happened, and your personal reflection (aim for well over 60 words).",
+      "modelAnswer": "Assessed on the official Cambridge 25-mark writing rubric: Creation of texts (Wc: 5) — clear magazine article features and personal viewpoint; Vocabulary (Wv: 3) — well-chosen expressive language; Structure (Ws: 7) — chronological/logical paragraphs with connectives; Grammar & punctuation (Wg: 7) — varied sentence structures and accurate punctuation; Spelling (Ww: 3). Responses under 21 words score 0; 21–60 words cap at 7 marks.",
+      "selfCheckPrompts": [
+        "Does your article use magazine features (catchy headline, lively audience-aware tone) and cover who, why famous, visit purpose, and what you admired/learnt?",
+        "Have you structured clear, connected paragraphs with varied sentence openers and accurate punctuation?",
+        "Did you write well over 60 words and proofread your spelling?"
+      ],
+      "evidenceLinks": []
+    }
+  ]
+}

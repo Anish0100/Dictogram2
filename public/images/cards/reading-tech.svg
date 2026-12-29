@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#311f57"/>
+      <stop offset="100%" stop-color="#141022"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <circle cx="200" cy="145" r="100" fill="#a78bfa" fill-opacity="0.14"/>
+  <!-- Open Manuscript -->
+  <path d="M80 185 Q140 165 200 188 Q260 165 320 185 L320 225 Q260 206 200 228 Q140 206 80 225 Z" fill="#241942" stroke="#8b5cf6" stroke-width="3"/>
+  <rect x="104" y="192" width="76" height="5" rx="2.5" fill="#c4b5fd" fill-opacity="0.6"/>
+  <rect x="220" y="192" width="76" height="5" rx="2.5" fill="#fde68a" fill-opacity="0.8"/>
+  <!-- Glowing Magnifying Lens -->
+  <circle cx="195" cy="122" r="48" fill="#6d28d9" fill-opacity="0.28" stroke="url(#gold)" stroke-width="6"/>
+  <circle cx="182" cy="108" r="14" fill="#ffffff" fill-opacity="0.18"/>
+  <line x1="230" y1="156" x2="275" y2="201" stroke="url(#gold)" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="122" cy="74" r="4" fill="#fde68a"/>
+  <circle cx="290" cy="84" r="3.5" fill="#c4b5fd"/>
+</svg>

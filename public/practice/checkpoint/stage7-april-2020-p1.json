@@ -1,0 +1,261 @@
+{
+  "id": "checkpoint-stage7-april-2020-p1",
+  "paper": 1,
+  "stage": "Stage 7",
+  "year": 2020,
+  "monthLabel": "April 2020",
+  "title": "The Salt-Marsh Observatory",
+  "sourceFiles": {
+    "insert": "Stage7_April2020_P1_INS_demo.pdf",
+    "questions": "Stage7_April2020_P1_RP_demo.pdf",
+    "markScheme": "Stage7_April2020_P1_MS_demo.pdf"
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Every November, when freezing gales sweep across the eastern estuary, thousands of migrating brent geese touch down on the salt marsh at dawn. From the timber walkway, the mudflats look deceptively bare, yet beneath the shallow pools lies a teeming pantry of eelgrass roots and tiny shellfish."
+    },
+    {
+      "id": "p2",
+      "text": "Dr. Priya Nair has managed the Salt-Marsh Observatory for eleven winters. Rather than building towering concrete walls to keep the rising tide out, her team restored three miles of natural reed beds that absorb wave energy like a giant green sponge."
+    },
+    {
+      "id": "p3",
+      "text": "Inside the cedar-clad field station, rows of waterproof notebooks sit beside brass binoculars and tide charts. Each morning at 06:15, volunteers log wind speed, salinity, and bird counts before the incoming water covers the outer banks."
+    },
+    {
+      "id": "p4",
+      "text": "Last winter, automated sound sensors recorded a dramatic shift in flock calls whenever speedboats drifted inside the protected buoy line. As a result, the harbour council introduced a strict five-knot speed zone between October and March."
+    },
+    {
+      "id": "p5",
+      "text": "Local primary schools visit every Friday afternoon to measure mud temperature and sketch wading birds. 'Once children watch a curlew probe six inches into silt with its curved bill,' Dr. Nair notes, 'they stop calling the marsh wasteland and start defending it.'"
+    },
+    {
+      "id": "p6",
+      "text": "Critics initially argued that turning farmland back into tidal marsh would shrink local harvests. However, neighbouring orchards actually recorded fewer frost losses because the expanded water channel warmed winter night air by two crucial degrees."
+    },
+    {
+      "id": "p7",
+      "text": "As dusk settles, silver mist threads through the reeds and the observatory lantern flickers on. Protecting coastal wetlands, Dr. Nair insists, is never about locking nature behind glass—it is about learning to live alongside changing tides."
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "type": "mcq",
+      "questionText": "In Paragraph 1, why are the mudflats described as 'deceptively bare'?",
+      "marks": 1,
+      "options": [
+        "They look empty on the surface, but hold rich food underneath.",
+        "They are completely frozen solid throughout November.",
+        "No birds visit the estuary until late afternoon.",
+        "The timber walkway blocks visitors from seeing the water."
+      ],
+      "acceptedAnswers": [
+        "They look empty on the surface, but hold rich food underneath."
+      ],
+      "explanation": "The passage contrasts how bare the mudflats appear with the 'teeming pantry of eelgrass roots and tiny shellfish' hidden beneath the shallow pools.",
+      "hint": "Read the second sentence of Paragraph 1 closely to see what hides beneath the pools.",
+      "evidenceLinks": [
+        {
+          "paragraphId": "p1",
+          "clueText": "beneath the shallow pools lies a teeming pantry of eelgrass roots and tiny shellfish",
+          "note": "Explains why the bare surface is deceptive: plentiful food lies hidden underneath."
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "type": "short_text",
+      "questionText": "How many winters has Dr. Priya Nair managed the Salt-Marsh Observatory? Write a number or word.",
+      "marks": 1,
+      "acceptedAnswers": ["11", "eleven", "eleven winters", "11 winters"],
+      "explanation": "Paragraph 2 states explicitly that Dr. Priya Nair has managed the observatory for eleven winters.",
+      "hint": "Check the opening sentence of Paragraph 2.",
+      "evidenceLinks": [
+        {
+          "paragraphId": "p2",
+          "clueText": "managed the Salt-Marsh Observatory for eleven winters",
+          "note": "Direct factual recall from Paragraph 2."
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "true_false",
+      "questionText": "True or False: The observatory team built towering concrete walls to block the rising tide.",
+      "marks": 1,
+      "options": ["True", "False"],
+      "acceptedAnswers": ["False"],
+      "explanation": "False — Paragraph 2 states that 'Rather than building towering concrete walls', her team restored natural reed beds instead.",
+      "hint": "Look for the phrase 'Rather than' in Paragraph 2.",
+      "evidenceLinks": [
+        {
+          "paragraphId": "p2",
+          "clueText": "Rather than building towering concrete walls to keep the rising tide out, her team restored three miles of natural reed beds",
+          "note": "Shows the team avoided concrete walls and chose natural reed beds."
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "dropdown",
+      "questionText": "Choose the correct phrase from Paragraph 2 to complete the sentence: The restored reed beds absorb wave energy like a ____.",
+      "marks": 1,
+      "options": [
+        "teeming pantry",
+        "giant green sponge",
+        "silver mist",
+        "curved bill"
+      ],
+      "acceptedAnswers": ["giant green sponge"],
+      "explanation": "Paragraph 2 uses the simile 'absorb wave energy like a giant green sponge' to show how reed beds soak up tide force.",
+      "hint": "Scan the end of Paragraph 2 for a simile using 'like'.",
+      "evidenceLinks": [
+        {
+          "paragraphId": "p2",
+          "clueText": "absorb wave energy like a giant green sponge",
+          "note": "Simile comparing reed beds to a sponge soaking up waves."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "type": "multi_select",
+      "questionText": "Select TWO measurements that volunteers log each morning at 06:15 inside the field station.",
+      "marks": 2,
+      "options": [
+        "Wind speed",
+        "Orchard apple weight",
+        "Salinity",
+        "Train arrival times"
+      ],
+      "acceptedAnswers": ["Wind speed", "Salinity"],
+      "explanation": "Paragraph 3 lists three morning measurements: 'wind speed, salinity, and bird counts'. Orchard harvests and train times are not logged at 06:15.",
+      "hint": "Look at the second sentence of Paragraph 3.",
+      "evidenceLinks": [
+        {
+          "paragraphId": "p3",
+          "clueText": "volunteers log wind speed, salinity, and bird counts",
+          "note": "Lists exact measurements recorded every morning at 06:15."
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "type": "short_text",
+      "questionText": "What speed limit did the harbour council introduce between October and March?",
+      "marks": 1,
+      "acceptedAnswers": ["five-knot", "five knots", "5 knots", "5-knot", "five-knot speed zone"],
+      "explanation": "Paragraph 4 states that the harbour council introduced a strict 'five-knot speed zone' between October and March.",
+      "hint": "Look at the end of Paragraph 4.",
+      "evidenceLinks": [
+        {
+          "paragraphId": "p4",
+          "clueText": "strict five-knot speed zone between October and March",
+          "note": "Exact speed restriction introduced after sound sensor findings."
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "type": "matching",
+      "questionText": "Match each feature in the passage to its role or effect.",
+      "marks": 2,
+      "matchingPairs": [
+        { "left": "Automated sound sensors", "right": "Detected shifts in flock calls near speedboats" },
+        { "left": "Friday school visits", "right": "Help children value and defend the marsh" },
+        { "left": "Expanded water channel", "right": "Warmed night air by two degrees for orchards" }
+      ],
+      "explanation": "Paragraph 4 links sound sensors to boat noise; Paragraph 5 links school visits to children defending the marsh; Paragraph 6 links the water channel to warmer winter night air.",
+      "hint": "Check Paragraphs 4, 5, and 6 in order.",
+      "evidenceLinks": [
+        {
+          "paragraphId": "p4",
+          "clueText": "automated sound sensors recorded a dramatic shift in flock calls",
+          "note": "Explains how boat disturbance was measured."
+        },
+        {
+          "paragraphId": "p6",
+          "clueText": "expanded water channel warmed winter night air by two crucial degrees",
+          "note": "Explains why nearby orchards suffered fewer frost losses."
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "type": "mcq",
+      "questionText": "In Paragraph 6, why did critics' fears about turning farmland back into marsh prove wrong?",
+      "marks": 1,
+      "options": [
+        "Nearby orchards actually had fewer frost losses thanks to warmer night air.",
+        "The marsh was drained again every spring for wheat planting.",
+        "Volunteers paid farmers out of ticket sales from birdwatchers.",
+        "Frost completely vanished from the entire country."
+      ],
+      "acceptedAnswers": [
+        "Nearby orchards actually had fewer frost losses thanks to warmer night air."
+      ],
+      "explanation": "Paragraph 6 uses 'However' to show that instead of shrinking harvests, the expanded water channel warmed winter night air by two degrees and reduced frost damage.",
+      "hint": "Look after the word 'However' in Paragraph 6.",
+      "evidenceLinks": [
+        {
+          "paragraphId": "p6",
+          "clueText": "neighbouring orchards actually recorded fewer frost losses because the expanded water channel warmed winter night air",
+          "note": "Direct evidence overturning the critics' prediction."
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "type": "mcq",
+      "questionText": "Identify the metaphor in Paragraph 7 and explain its literal meaning: 'silver mist threads through the reeds'.",
+      "marks": 1,
+      "options": [
+        "Mist winds thinly between the reeds like delicate silver thread.",
+        "Someone tied silver sewing yarn around every plant.",
+        "The reeds turned into metal wires at sunset.",
+        "Heavy rain flooded the cedar field station."
+      ],
+      "acceptedAnswers": [
+        "Mist winds thinly between the reeds like delicate silver thread."
+      ],
+      "explanation": "'Silver mist threads through the reeds' transfers the fine, weaving quality of thread onto evening mist moving gently between stalks.",
+      "hint": "Think about how thin mist moves between upright reeds at dusk.",
+      "evidenceLinks": [
+        {
+          "paragraphId": "p7",
+          "clueText": "silver mist threads through the reeds",
+          "note": "Metaphor blending thin weaving thread with evening mist."
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "type": "theory_writing",
+      "questionText": "Explain in your own words how Dr. Priya Nair's approach combines science, community, and respect for nature. Support your ideas with details from Paragraphs 2, 5, and 7.",
+      "marks": 4,
+      "explanation": "Strong answers explain working alongside tides rather than blocking them, gathering daily evidence, and involving local schools so children care for the wetland.",
+      "hint": "Link three strands: natural flood defence (Para 2), school visits (Para 5), and living alongside tides (Para 7).",
+      "modelAnswer": "Dr. Nair protects the coast by restoring natural reed beds instead of building concrete barriers, while gathering daily scientific data and inviting local schools to study the birds so young people learn to value and protect the marsh alongside natural tides.",
+      "selfCheckPrompts": [
+        "Did you mention restoring reed beds instead of concrete walls (Paragraph 2)?",
+        "Did you explain how Friday school visits change children's attitude (Paragraph 5)?",
+        "Did you refer to living alongside changing tides rather than locking nature away (Paragraph 7)?"
+      ],
+      "evidenceLinks": [
+        {
+          "paragraphId": "p2",
+          "clueText": "restored three miles of natural reed beds",
+          "note": "Shows working with nature rather than fighting it with concrete."
+        },
+        {
+          "paragraphId": "p7",
+          "clueText": "never about locking nature behind glass—it is about learning to live alongside changing tides",
+          "note": "Summarises her core philosophy in the closing line."
+        }
+      ]
+    }
+  ]
+}

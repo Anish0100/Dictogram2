@@ -1,0 +1,260 @@
+{
+  "id": "checkpoint-stage7-october-2020-p1",
+  "paper": 1,
+  "stage": "Stage 7",
+  "year": 2020,
+  "monthLabel": "October 2020",
+  "title": "The Clockmaker’s Workshop",
+  "sourceFiles": {
+    "insert": "Stage7_October2020_P1_INS_demo.pdf",
+    "questions": "Stage7_October2020_P1_RP_demo.pdf",
+    "markScheme": "Stage7_October2020_P1_MS_demo.pdf"
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Tucked behind a narrow cobbled courtyard, Mr. Osei’s clock workshop sounded like a quiet forest of ticking crickets. More than eighty wooden, brass, and enamel clocks covered the walls, each keeping time at its own gentle pace."
+    },
+    {
+      "id": "p2",
+      "text": "Before touching a broken timepiece, Mr. Osei always places a square of velvet cloth across his workbench so tiny brass screws cannot bounce away. Under a bright jeweller’s lamp, he examines every gear through a brass magnifying eyeglass."
+    },
+    {
+      "id": "p3",
+      "text": "His proudest repair was a century-old railway station clock whose rusted pendulum had stood frozen for forty years. After soaking each cog in warm oil and polishing the bent axle by hand, the giant hands finally stirred back to life."
+    },
+    {
+      "id": "p4",
+      "text": "Many modern customers bring digital watches thinking repairs are impossible, yet Mr. Osei insists mechanical clocks are built to outlive their owners. 'A fine spring does not ask for batteries,' he laughs; 'it only asks for patience and clean oil.'"
+    },
+    {
+      "id": "p5",
+      "text": "On rainy Saturdays, local teenagers crowd beside his counter for free repair clubs. Instead of tossing cracked alarms into landfill, they learn how balance wheels work and leave proud of fixing something with their own hands."
+    },
+    {
+      "id": "p6",
+      "text": "To test accuracy, Mr. Osei compares every freshly oiled clock against a tall mahogany regulator that stands beside the window. If a watch loses even four seconds overnight, he opens the casing again and adjusts the hairspring by a hair’s breadth."
+    },
+    {
+      "id": "p7",
+      "text": "Outside, rush-hour buses roar past the alley, yet inside the workshop time moves with deliberate grace. Every chime reminds visitors that careful craftsmanship turns ordinary minutes into something worth keeping."
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "type": "mcq",
+      "questionText": "Why does Mr. Osei spread a square of velvet cloth across his workbench in Paragraph 2?",
+      "marks": 1,
+      "options": [
+        "To stop tiny brass screws from bouncing away.",
+        "To decorate the bench for Saturday visitors.",
+        "To soak up warm oil from the railway clock.",
+        "To cover up broken digital watches."
+      ],
+      "acceptedAnswers": [
+        "To stop tiny brass screws from bouncing away."
+      ],
+      "explanation": "Paragraph 2 explains that the velvet cloth prevents tiny brass screws from bouncing off the workbench during repairs.",
+      "hint": "Read the opening sentence of Paragraph 2.",
+      "evidenceLinks": [
+        {
+          "paragraphId": "p2",
+          "clueText": "so tiny brass screws cannot bounce away",
+          "note": "States the exact practical purpose of the velvet cloth."
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "type": "short_text",
+      "questionText": "For how many years had the railway station clock stood frozen before Mr. Osei repaired it?",
+      "marks": 1,
+      "acceptedAnswers": ["40", "forty", "forty years", "40 years"],
+      "explanation": "Paragraph 3 notes that the railway station clock's rusted pendulum 'had stood frozen for forty years'.",
+      "hint": "Look at the first sentence of Paragraph 3.",
+      "evidenceLinks": [
+        {
+          "paragraphId": "p3",
+          "clueText": "stood frozen for forty years",
+          "note": "Exact duration before the restoration."
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "true_false",
+      "questionText": "True or False: Mr. Osei charges teenagers a high fee to attend his Saturday repair clubs.",
+      "marks": 1,
+      "options": ["True", "False"],
+      "acceptedAnswers": ["False"],
+      "explanation": "False — Paragraph 5 explicitly calls them 'free repair clubs' for local teenagers.",
+      "hint": "Check the first sentence of Paragraph 5.",
+      "evidenceLinks": [
+        {
+          "paragraphId": "p5",
+          "clueText": "local teenagers crowd beside his counter for free repair clubs",
+          "note": "Shows the Saturday clubs cost nothing."
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "dropdown",
+      "questionText": "Select the phrase from Paragraph 1 that describes the sound of the workshop: 'a quiet forest of ____'.",
+      "marks": 1,
+      "options": [
+        "warm oil",
+        "ticking crickets",
+        "gentle chimes",
+        "brass screws"
+      ],
+      "acceptedAnswers": ["ticking crickets"],
+      "explanation": "Paragraph 1 compares the workshop's many clocks to 'a quiet forest of ticking crickets'.",
+      "hint": "Check the end of the first sentence in Paragraph 1.",
+      "evidenceLinks": [
+        {
+          "paragraphId": "p1",
+          "clueText": "sounded like a quiet forest of ticking crickets",
+          "note": "Auditory simile capturing dozens of quiet ticks together."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "type": "multi_select",
+      "questionText": "Select TWO things Mr. Osei says a fine mechanical spring needs in Paragraph 4.",
+      "marks": 2,
+      "options": [
+        "Fresh batteries",
+        "Patience",
+        "Clean oil",
+        "A digital screen"
+      ],
+      "acceptedAnswers": ["Patience", "Clean oil"],
+      "explanation": "In Paragraph 4, Mr. Osei laughs that a fine spring 'does not ask for batteries'—it only asks for 'patience and clean oil'.",
+      "hint": "Read Mr. Osei's spoken quote at the end of Paragraph 4.",
+      "evidenceLinks": [
+        {
+          "paragraphId": "p4",
+          "clueText": "it only asks for patience and clean oil",
+          "note": "Directly names the two things mechanical springs need."
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "type": "short_text",
+      "questionText": "What type of wood is the tall regulator clock beside the window made from (Paragraph 6)?",
+      "marks": 1,
+      "acceptedAnswers": ["mahogany"],
+      "explanation": "Paragraph 6 mentions 'a tall mahogany regulator that stands beside the window'.",
+      "hint": "Look in the first sentence of Paragraph 6.",
+      "evidenceLinks": [
+        {
+          "paragraphId": "p6",
+          "clueText": "tall mahogany regulator that stands beside the window",
+          "note": "Identifies the exact wood of the reference clock."
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "type": "matching",
+      "questionText": "Match each item in the workshop to its purpose.",
+      "marks": 2,
+      "matchingPairs": [
+        { "left": "Brass magnifying eyeglass", "right": "Inspecting tiny gears under the lamp" },
+        { "left": "Saturday repair club", "right": "Teaching teenagers to fix cracked alarms" },
+        { "left": "Mahogany regulator", "right": "Checking whether repaired clocks keep exact time" }
+      ],
+      "explanation": "Paragraph 2 links the eyeglass to inspecting gears; Paragraph 5 links Saturday clubs to fixing cracked alarms; Paragraph 6 links the regulator to testing accuracy.",
+      "hint": "Review Paragraphs 2, 5, and 6.",
+      "evidenceLinks": [
+        {
+          "paragraphId": "p2",
+          "clueText": "examines every gear through a brass magnifying eyeglass",
+          "note": "Tool used for close inspection."
+        },
+        {
+          "paragraphId": "p6",
+          "clueText": "compares every freshly oiled clock against a tall mahogany regulator",
+          "note": "Standard reference clock for checking accuracy."
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "type": "mcq",
+      "questionText": "What does Mr. Osei do if a repaired watch loses even four seconds overnight?",
+      "marks": 1,
+      "options": [
+        "He opens the casing again and adjusts the hairspring slightly.",
+        "He replaces the entire clock face with a digital display.",
+        "He tells the customer that four seconds cannot be fixed.",
+        "He sends the watch to the railway station."
+      ],
+      "acceptedAnswers": [
+        "He opens the casing again and adjusts the hairspring slightly."
+      ],
+      "explanation": "Paragraph 6 shows his perfectionism: if a watch loses four seconds, he reopens it and adjusts the hairspring 'by a hair’s breadth'.",
+      "hint": "Read the second sentence of Paragraph 6.",
+      "evidenceLinks": [
+        {
+          "paragraphId": "p6",
+          "clueText": "opens the casing again and adjusts the hairspring by a hair’s breadth",
+          "note": "Shows his precision even over a four-second difference."
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "type": "mcq",
+      "questionText": "How does the writer create a contrast in Paragraph 7?",
+      "marks": 1,
+      "options": [
+        "By comparing loud rush-hour buses outside with calm, deliberate work inside.",
+        "By comparing summer weather with heavy winter snowstorms.",
+        "By showing teenagers arguing noisily over broken clocks.",
+        "By explaining why mahogany clocks are louder than buses."
+      ],
+      "acceptedAnswers": [
+        "By comparing loud rush-hour buses outside with calm, deliberate work inside."
+      ],
+      "explanation": "Paragraph 7 sets 'rush-hour buses roar past the alley' directly against 'inside the workshop time moves with deliberate grace'.",
+      "hint": "Look at the contrast signalled by 'yet' in Paragraph 7.",
+      "evidenceLinks": [
+        {
+          "paragraphId": "p7",
+          "clueText": "rush-hour buses roar past the alley, yet inside the workshop time moves with deliberate grace",
+          "note": "Explicit contrast between outside rush and inside calm."
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "type": "theory_writing",
+      "questionText": "What impression do you form of Mr. Osei's character across the passage? Use two separate pieces of evidence from the text to support your answer.",
+      "marks": 4,
+      "explanation": "Look for qualities like patience, generosity, and pride in careful work backed by specific details (e.g., Velvet cloth / 4-second adjustment / free Saturday repair clubs).",
+      "hint": "Pick two traits such as 'generous' and 'perfectionist', then connect each to a concrete detail from Paragraphs 2, 5, or 6.",
+      "selfCheckPrompts": [
+        "Did you name a clear character trait (e.g., patient, generous, meticulous)?",
+        "Did you support each trait with specific evidence from the passage?",
+        "Did you explain what that evidence reveals about Mr. Osei?"
+      ],
+      "evidenceLinks": [
+        {
+          "paragraphId": "p5",
+          "clueText": "local teenagers crowd beside his counter for free repair clubs",
+          "note": "Shows generosity and eagerness to pass on practical skills."
+        },
+        {
+          "paragraphId": "p6",
+          "clueText": "adjusts the hairspring by a hair’s breadth",
+          "note": "Demonstrates extraordinary care and high standards."
+        }
+      ]
+    }
+  ]
+}

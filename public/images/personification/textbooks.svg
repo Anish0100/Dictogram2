@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#FEF3C7"/>
+  <!-- Study wall & wooden shelf -->
+  <rect x="55" y="435" width="690" height="36" rx="10" fill="#92400E" stroke="#451A03" stroke-width="5"/>
+  <rect x="115" y="471" width="32" height="55" rx="6" fill="#78350F"/>
+  <rect x="653" y="471" width="32" height="55" rx="6" fill="#78350F"/>
+  <!-- Straight marching row of upright colourful textbooks -->
+  <g stroke="#1E1B4B" stroke-width="4">
+    <rect x="135" y="175" width="66" height="260" rx="8" fill="#7C3AED"/>
+    <rect x="148" y="210" width="40" height="14" rx="4" fill="#FDE68A" stroke="none"/>
+    <rect x="206" y="175" width="66" height="260" rx="8" fill="#F59E0B"/>
+    <rect x="219" y="210" width="40" height="14" rx="4" fill="#FFFBEB" stroke="none"/>
+    <rect x="277" y="175" width="66" height="260" rx="8" fill="#10B981"/>
+    <rect x="290" y="210" width="40" height="14" rx="4" fill="#FEF08A" stroke="none"/>
+    <rect x="348" y="175" width="66" height="260" rx="8" fill="#3B82F6"/>
+    <rect x="361" y="210" width="40" height="14" rx="4" fill="#EFF6FF" stroke="none"/>
+    <rect x="419" y="175" width="66" height="260" rx="8" fill="#EC4899"/>
+    <rect x="432" y="210" width="40" height="14" rx="4" fill="#FDE68A" stroke="none"/>
+    <rect x="490" y="175" width="66" height="260" rx="8" fill="#8B5CF6"/>
+    <rect x="503" y="210" width="40" height="14" rx="4" fill="#FEF3C7" stroke="none"/>
+    <rect x="561" y="175" width="66" height="260" rx="8" fill="#EF4444"/>
+    <rect x="574" y="210" width="40" height="14" rx="4" fill="#FDE68A" stroke="none"/>
+    <rect x="632" y="175" width="44" height="260" rx="8" fill="#FBBF24"/>
+  </g>
+</svg>

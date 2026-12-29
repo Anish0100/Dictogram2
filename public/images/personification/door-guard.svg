@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="hallWall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EEF2FF"/>
+      <stop offset="100%" stop-color="#C7D2FE"/>
+    </linearGradient>
+    <linearGradient id="oakDoor" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#92400E"/>
+      <stop offset="100%" stop-color="#451A03"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="475" fill="url(#hallWall)"/>
+  <rect y="475" width="800" height="125" fill="#64748B"/>
+  <!-- Doorway -->
+  <rect x="445" y="75" width="245" height="400" rx="10" fill="url(#oakDoor)" stroke="#FBBF24" stroke-width="6"/>
+  <rect x="475" y="108" width="185" height="145" rx="6" fill="#78350F" opacity="0.7"/>
+  <circle cx="470" cy="285" r="10" fill="#FBBF24"/>
+  <!-- Uniformed Watchful Guard -->
+  <ellipse cx="290" cy="520" rx="95" ry="20" fill="#1E293B" opacity="0.32"/>
+  <g transform="translate(290 295)">
+    <!-- Legs -->
+    <rect x="-38" y="88" width="32" height="130" rx="10" fill="#1E1B4B"/>
+    <rect x="6" y="88" width="32" height="130" rx="10" fill="#1E1B4B"/>
+    <ellipse cx="-22" cy="222" rx="26" ry="12" fill="#0F172A"/>
+    <ellipse cx="22" cy="222" rx="26" ry="12" fill="#0F172A"/>
+    <!-- Uniform coat -->
+    <rect x="-56" y="-22" width="112" height="125" rx="20" fill="#4C1D95" stroke="#A78BFA" stroke-width="4"/>
+    <polygon points="0,-22 -24,-22 0,25 24,-22" fill="#F8FAFC"/>
+    <rect x="-58" y="55" width="116" height="16" rx="4" fill="#FBBF24"/>
+    <!-- Gold badge -->
+    <polygon points="28,12 34,24 46,24 36,32 40,44 28,36 16,44 20,32 10,24 22,24" fill="#FBBF24"/>
+    <!-- Arms -->
+    <path d="M -52 -12 L -74 75" stroke="#4C1D95" stroke-width="24" stroke-linecap="round"/>
+    <path d="M 52 -12 L 74 75" stroke="#4C1D95" stroke-width="24" stroke-linecap="round"/>
+    <!-- Head & peaked cap -->
+    <circle cx="0" cy="-74" r="42" fill="#FDBA74"/>
+    <path d="M -46 -98 L 46 -98 L 36 -136 L -36 -136 Z" fill="#312E81"/>
+    <rect x="-52" y="-102" width="104" height="12" rx="6" fill="#0F172A"/>
+    <circle cx="-13" cy="-74" r="4.5" fill="#0F172A"/><circle cx="15" cy="-74" r="4.5" fill="#0F172A"/>
+    <line x1="-10" y1="-55" x2="12" y2="-55" stroke="#7C2D12" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>
