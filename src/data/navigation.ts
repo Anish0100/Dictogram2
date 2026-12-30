@@ -117,19 +117,13 @@ export const NAV_ITEMS: NavItem[] = [
         slug: 'strong-adjectives',
         summary: 'Replace vague words like “big” or “nice” with sharper choices.',
       },
+      {
+        label: 'Style',
+        path: '/grammatical-techniques/style',
+        slug: 'style',
+        summary: 'Shape tone, register, sentence variety, and formality to match your audience.',
+      },
     ],
-  },
-  {
-    id: 'fiction',
-    label: 'Fiction',
-    path: '/fiction',
-    icon: 'book-open',
-  },
-  {
-    id: 'non-fiction',
-    label: 'Non-Fiction',
-    path: '/non-fiction',
-    icon: 'newspaper',
   },
   {
     id: 'reading-techniques',
@@ -192,6 +186,20 @@ export const NAV_ITEMS: NavItem[] = [
     label: 'Text Structure',
     path: '/text-structure',
     icon: 'layout-template',
+    subItems: [
+      {
+        label: 'Fiction',
+        path: '/text-structure/fiction',
+        slug: 'fiction',
+        summary: 'Explore story arcs, openings, shifting tension, and imaginative scene structure.',
+      },
+      {
+        label: 'Non-Fiction',
+        path: '/text-structure/non-fiction',
+        slug: 'non-fiction',
+        summary: 'See how articles, speeches, reports, and arguments organise facts and viewpoints.',
+      },
+    ],
   },
   {
     id: 'story-mode',
@@ -262,7 +270,7 @@ export const TOPICS: TopicMeta[] = [
   {
     id: 'fiction',
     title: 'Fiction',
-    path: '/fiction',
+    path: '/text-structure/fiction',
     icon: 'book-open',
     thumbnailSrc: '/images/cards/fiction.png',
     thumbnailAlt: 'Open storybook rising into a glowing floating lantern island',
@@ -279,7 +287,7 @@ export const TOPICS: TopicMeta[] = [
   {
     id: 'non-fiction',
     title: 'Non-Fiction',
-    path: '/non-fiction',
+    path: '/text-structure/non-fiction',
     icon: 'newspaper',
     thumbnailSrc: '/images/cards/non-fiction.svg',
     thumbnailAlt: 'Brass globe beside an illustrated article dispatch',

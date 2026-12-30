@@ -1,15 +1,17 @@
-import React, { useCallback, useLayoutEffect, useRef, useState } from 'react';
-import { Link } from 'react-router-dom';
+import React, { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { Link, useSearchParams } from 'react-router-dom';
 import {
   ArrowLeft,
   ArrowLeftRight,
   ArrowRight,
   CheckCircle2,
   Compass,
+  FlaskConical,
   GitBranch,
   HelpCircle,
   Lightbulb,
   Link2,
+  Play,
   RotateCcw,
   Scissors,
   Search,
@@ -41,7 +43,192 @@ interface SchematicLine {
   active: boolean;
   dimmed?: boolean;
   dashed?: boolean;
+  pathD?: string;
 }
+
+type PurposeKey =
+  | 'informative'
+  | 'instructive'
+  | 'persuasive'
+  | 'descriptive'
+  | 'interrogative'
+  | 'subjunctive';
+
+type PurposeTokenRole =
+  | 'subj'
+  | 'impliedSubj'
+  | 'verb'
+  | 'auxVerb'
+  | 'subjVerb'
+  | 'trigger'
+  | 'modifier'
+  | 'appeal'
+  | 'personification'
+  | 'adverb'
+  | 'simile'
+  | 'punct';
+
+interface PurposeToken {
+  text: string;
+  role?: PurposeTokenRole;
+  tag?: string;
+  tier?: 1 | 2;
+  step?: 1 | 2 | 3 | 4;
+}
+
+interface PurposeItemMeta {
+  key: PurposeKey;
+  title: string;
+  subtitle: string;
+  subNodeLabel?: string;
+  patternBadge: string;
+  rule: string;
+  overlapTag?: string;
+  tokens: PurposeToken[];
+}
+
+const PURPOSE_ORDER: PurposeKey[] = [
+  'informative',
+  'instructive',
+  'persuasive',
+  'descriptive',
+  'interrogative',
+  'subjunctive',
+];
+
+const PURPOSE_DATA: Record<PurposeKey, PurposeItemMeta> = {
+  informative: {
+    key: 'informative',
+    title: 'Informative',
+    subtitle: 'States clear, specific facts',
+    subNodeLabel: 'Declarative',
+    patternBadge: 'Fact / Statement ( . )',
+    rule: 'States clear, specific facts as a complete declarative statement.',
+    tokens: [
+      { text: 'Mobile technology', role: 'subj', tag: '(S)', tier: 1, step: 1 },
+      { text: ' ' },
+      { text: 'can encourage and also discourage', role: 'verb', tag: '(V)', tier: 1, step: 2 },
+      { text: ' learning' },
+      { text: '.', role: 'punct', tag: '( . )', tier: 1, step: 3 },
+    ],
+  },
+  instructive: {
+    key: 'instructive',
+    title: 'Instructive',
+    subtitle: 'Directs actions or steps',
+    subNodeLabel: 'Imperative',
+    patternBadge: 'Command / Steps ( . / ! )',
+    rule: 'Directs actions or clear step-by-step instructions to the reader.',
+    overlapTag: 'Often starts with a verb · implied [You]',
+    tokens: [
+      { text: '[You]', role: 'impliedSubj', tag: '(implied S)', tier: 1, step: 1 },
+      { text: ' ' },
+      { text: 'Start off', role: 'verb', tag: '(V)', tier: 2, step: 2 },
+      { text: ' on grass or smooth gravel' },
+      { text: '.', role: 'punct', tag: '( . )', tier: 1, step: 3 },
+    ],
+  },
+  persuasive: {
+    key: 'persuasive',
+    title: 'Persuasive',
+    subtitle: 'Convinces or argues a point',
+    patternBadge: 'Claim + Appeal',
+    rule: 'Combines strong claims with appealing modifiers to persuade or convince.',
+    tokens: [
+      { text: 'Try', role: 'verb', tag: '(V)', tier: 1, step: 1 },
+      { text: ' our ' },
+      { text: 'best', role: 'modifier', tag: '(modifier)', tier: 2, step: 2 },
+      { text: ' ' },
+      { text: 'pasta ideas here', role: 'appeal', tag: '(appeal)', tier: 1, step: 3 },
+      { text: '.' },
+    ],
+  },
+  descriptive: {
+    key: 'descriptive',
+    title: 'Descriptive',
+    subtitle: 'Creates imagery with sensory words',
+    subNodeLabel: 'Poetic',
+    patternBadge: 'Imagery / Sensory',
+    rule: 'Creates vivid mental pictures using sensory language and figurative devices.',
+    tokens: [
+      { text: 'Night ' },
+      { text: 'crawled', role: 'personification', tag: '(personification)', tier: 1, step: 1 },
+      { text: ' in ' },
+      { text: 'stealthily', role: 'adverb', tag: '(adverb)', tier: 2, step: 2 },
+      { text: ' ' },
+      { text: 'like a furtive cobra', role: 'simile', tag: '(simile)', tier: 1, step: 3 },
+      { text: '.' },
+    ],
+  },
+  interrogative: {
+    key: 'interrogative',
+    title: 'Interrogative',
+    subtitle: 'Asks a question',
+    patternBadge: 'Question ( ? )',
+    rule: 'Places an auxiliary or question word before the subject to ask a question.',
+    tokens: [
+      { text: 'Did', role: 'auxVerb', tag: '(Aux V)', tier: 1, step: 1 },
+      { text: ' ' },
+      { text: 'you', role: 'subj', tag: '(S)', tier: 2, step: 2 },
+      { text: ' ' },
+      { text: 'finish', role: 'verb', tag: '(V)', tier: 1, step: 3 },
+      { text: ' the assignment' },
+      { text: '?', role: 'punct', tag: '( ? )', tier: 1, step: 4 },
+    ],
+  },
+  subjunctive: {
+    key: 'subjunctive',
+    title: 'Subjunctive',
+    subtitle: 'Expresses wishes, hypotheticals, or necessity',
+    patternBadge: 'Wish / Hypothetical',
+    rule: 'Uses unreal or formal verb forms (such as "were") for wishes and hypotheticals.',
+    tokens: [
+      { text: 'I ' },
+      { text: 'wish', role: 'trigger', tag: '(trigger)', tier: 2, step: 1 },
+      { text: ' ' },
+      { text: 'he', role: 'subj', tag: '(S)', tier: 1, step: 2 },
+      { text: ' ' },
+      { text: 'were', role: 'subjVerb', tag: '(subjunctive V)', tier: 2, step: 3 },
+      { text: ' here today.' },
+    ],
+  },
+};
+
+const PERSUASIVE_DEVICES: { name: string; hint: string }[] = [
+  { name: 'Flattery', hint: 'Compliments the reader cleanly' },
+  { name: 'Opinion', hint: 'Presents personal belief as fact' },
+  { name: 'Hyperbole', hint: 'Deliberate, bold exaggeration' },
+  { name: 'Personal pronouns', hint: 'Uses you, we, our for bond' },
+  { name: 'Imperative command', hint: 'Direct call asking you to act' },
+  { name: 'Triples', hint: 'Three linked points for rhythm' },
+  { name: 'Emotive language', hint: 'Sparks strong feelings at once' },
+  { name: 'Statistics', hint: 'Numbers that make claims concrete' },
+  { name: 'Rhetorical question', hint: 'Prompts silent agreement' },
+  { name: 'Extreme adjectives', hint: 'Strong superlatives (best, vital)' },
+];
+
+const DESCRIPTIVE_DEVICES = [
+  'Simile',
+  'Metaphor',
+  'Personification',
+  'Powerful verbs & adjectives',
+  'Alliteration & assonance',
+];
+
+const PURPOSE_TOKEN_COLOR: Record<PurposeTokenRole, string> = {
+  subj: '#FACC15',
+  impliedSubj: '#FBBF24',
+  verb: '#38BDF8',
+  auxVerb: '#38BDF8',
+  subjVerb: '#38BDF8',
+  trigger: '#C084FC',
+  modifier: '#FBBF24',
+  appeal: '#34D399',
+  personification: '#FBBF24',
+  adverb: '#38BDF8',
+  simile: '#34D399',
+  punct: '#34D399',
+};
 
 type CompoundTab = 'same_fanboys' | 'diff_fanboys' | 'diff_semicolon';
 type FanboysKey = 'for' | 'and' | 'nor' | 'but' | 'or' | 'yet' | 'so';
@@ -332,10 +519,9 @@ interface SubordEntry {
   pillLabel: string;
   frontWord: string;
   backWord: string;
-  depBodyFront: string;
-  depBodyBack: string;
-  indepFront: string;
-  indepBack: string;
+  depBodyTokens: ClauseToken[];
+  indepFrontTokens: ClauseToken[];
+  indepBackTokens: ClauseToken[];
   meaningNote: string;
 }
 
@@ -355,10 +541,9 @@ const SUBORD_EXAMPLES: Record<SubordKey, SubordEntry> = {
     pillLabel: 'after',
     frontWord: 'After',
     backWord: 'after',
-    depBodyFront: 'she had finished eating',
-    depBodyBack: 'she had finished eating.',
-    indepFront: 'Kayla went to sleep.',
-    indepBack: 'Kayla went to sleep',
+    depBodyTokens: svClause('she', 'had finished', 'eating'),
+    indepFrontTokens: svClause('Kayla', 'went', 'to sleep', '.'),
+    indepBackTokens: svClause('Kayla', 'went', 'to sleep'),
     meaningNote: 'After (time) — Shows that one action happened later than another.',
   },
   before: {
@@ -366,10 +551,9 @@ const SUBORD_EXAMPLES: Record<SubordKey, SubordEntry> = {
     pillLabel: 'before',
     frontWord: 'Before',
     backWord: 'before',
-    depBodyFront: 'the storm arrived',
-    depBodyBack: 'the storm arrived.',
-    indepFront: 'we hurried indoors.',
-    indepBack: 'We hurried indoors',
+    depBodyTokens: svClause('the storm', 'arrived'),
+    indepFrontTokens: svClause('we', 'hurried', 'indoors', '.'),
+    indepBackTokens: svClause('We', 'hurried', 'indoors'),
     meaningNote: 'Before (time) — Shows an action taking place earlier than another event.',
   },
   unless: {
@@ -377,10 +561,9 @@ const SUBORD_EXAMPLES: Record<SubordKey, SubordEntry> = {
     pillLabel: 'unless',
     frontWord: 'Unless',
     backWord: 'unless',
-    depBodyFront: 'you leave early',
-    depBodyBack: 'you leave early.',
-    indepFront: 'you will miss the train.',
-    indepBack: 'You will miss the train',
+    depBodyTokens: svClause('you', 'leave', 'early'),
+    indepFrontTokens: svClause('you', 'will miss', 'the train', '.'),
+    indepBackTokens: svClause('You', 'will miss', 'the train'),
     meaningNote: 'Unless (condition) — Introduces an exception needed to avoid a result.',
   },
   although: {
@@ -388,10 +571,9 @@ const SUBORD_EXAMPLES: Record<SubordKey, SubordEntry> = {
     pillLabel: 'although / though',
     frontWord: 'Although',
     backWord: 'although',
-    depBodyFront: 'the path was steep',
-    depBodyBack: 'the path was steep.',
-    indepFront: 'Maya reached the summit.',
-    indepBack: 'Maya reached the summit',
+    depBodyTokens: svClause('the path', 'was', 'steep'),
+    indepFrontTokens: svClause('Maya', 'reached', 'the summit', '.'),
+    indepBackTokens: svClause('Maya', 'reached', 'the summit'),
     meaningNote: 'Although / though (contrast) — Sets up a surprising contrast against the main clause.',
   },
   while: {
@@ -399,10 +581,9 @@ const SUBORD_EXAMPLES: Record<SubordKey, SubordEntry> = {
     pillLabel: 'while',
     frontWord: 'While',
     backWord: 'while',
-    depBodyFront: 'Dad cooked dinner',
-    depBodyBack: 'Dad cooked dinner.',
-    indepFront: 'Tariq set the table.',
-    indepBack: 'Tariq set the table',
+    depBodyTokens: svClause('Dad', 'cooked', 'dinner'),
+    indepFrontTokens: svClause('Tariq', 'set', 'the table', '.'),
+    indepBackTokens: svClause('Tariq', 'set', 'the table'),
     meaningNote: 'While (time / contrast) — Links two actions happening at the same time.',
   },
   until: {
@@ -410,10 +591,9 @@ const SUBORD_EXAMPLES: Record<SubordKey, SubordEntry> = {
     pillLabel: 'until',
     frontWord: 'Until',
     backWord: 'until',
-    depBodyFront: 'the bell rings',
-    depBodyBack: 'the bell rings.',
-    indepFront: 'everyone stays seated.',
-    indepBack: 'Everyone stays seated',
+    depBodyTokens: svClause('the bell', 'rings'),
+    indepFrontTokens: svClause('everyone', 'stays', 'seated', '.'),
+    indepBackTokens: svClause('Everyone', 'stays', 'seated'),
     meaningNote: 'Until (time limit) — Marks the point in time when an action stops or changes.',
   },
   because: {
@@ -421,10 +601,9 @@ const SUBORD_EXAMPLES: Record<SubordKey, SubordEntry> = {
     pillLabel: 'because',
     frontWord: 'Because',
     backWord: 'because',
-    depBodyFront: 'the road was icy',
-    depBodyBack: 'the road was icy.',
-    indepFront: 'the bus drove slowly.',
-    indepBack: 'The bus drove slowly',
+    depBodyTokens: svClause('the road', 'was', 'icy'),
+    indepFrontTokens: svClause('the bus', 'drove', 'slowly', '.'),
+    indepBackTokens: svClause('The bus', 'drove', 'slowly'),
     meaningNote: 'Because (reason) — Explains the cause or reason behind the main clause.',
   },
 };
@@ -509,16 +688,86 @@ const AnnotatedSentenceDiagram: React.FC<AnnotatedSentenceDiagramProps> = ({
   );
 };
 
+const useStaggeredPulse = (eligible: boolean) => {
+  const [cancelled, setCancelled] = useState(false);
+  const [active, setActive] = useState(false);
+
+  useEffect(() => {
+    if (!eligible) {
+      setActive(false);
+      setCancelled(false);
+      return;
+    }
+    if (cancelled) {
+      setActive(false);
+      return;
+    }
+
+    let cycle = 1;
+    let hideTimer: number | undefined;
+    let nextCycleTimer: number | undefined;
+
+    const triggerBurst = () => {
+      setActive(true);
+      hideTimer = window.setTimeout(() => {
+        setActive(false);
+        if (cycle < 3) {
+          nextCycleTimer = window.setTimeout(() => {
+            cycle += 1;
+            triggerBurst();
+          }, 10000);
+        }
+      }, 1750);
+    };
+
+    triggerBurst();
+
+    return () => {
+      if (hideTimer !== undefined) window.clearTimeout(hideTimer);
+      if (nextCycleTimer !== undefined) window.clearTimeout(nextCycleTimer);
+    };
+  }, [eligible, cancelled]);
+
+  const cancel = useCallback(() => {
+    setCancelled(true);
+    setActive(false);
+  }, []);
+
+  return { active, cancel };
+};
+
 export const SentencesPage: React.FC<SentencesPageProps> = ({
   onMarkSeen,
   onUpdateTopicStatus,
 }) => {
+  const [searchParams] = useSearchParams();
+  const initialBranchParam = searchParams.get('branch');
+  const initialPurposeParam = searchParams.get('purpose') as PurposeKey | null;
+
   // Progressive reveal state (zero blocking modals)
-  const [activeBranch, setActiveBranch] = useState<RootBranch>(null);
+  const [activeBranch, setActiveBranch] = useState<RootBranch>(
+    initialBranchParam === 'purpose'
+      ? 'purpose'
+      : initialBranchParam === 'structure'
+      ? 'structure'
+      : initialBranchParam === 'length'
+      ? 'length'
+      : null
+  );
 
   // Branch A: Sentence Length state
   const [activeLength, setActiveLength] = useState<LengthSubType>(null);
   const [lengthTagsVisible, setLengthTagsVisible] = useState(false);
+
+  // Branch C: Sentence Purpose state
+  const [activePurpose, setActivePurpose] = useState<PurposeKey | null>(
+    initialPurposeParam && PURPOSE_ORDER.includes(initialPurposeParam) ? initialPurposeParam : null
+  );
+  const [purposePlayKey, setPurposePlayKey] = useState(0);
+  const [purposePlaying, setPurposePlaying] = useState(initialBranchParam === 'purpose' && Boolean(initialPurposeParam));
+  const [factVsOpinionMode, setFactVsOpinionMode] = useState<'fact' | 'opinion'>('fact');
+  const [persuasiveDrawerOpen, setPersuasiveDrawerOpen] = useState(false);
+  const [descriptiveDrawerOpen, setDescriptiveDrawerOpen] = useState(false);
 
   // Branch B: Sentence Structure state
   const [activeStructure, setActiveStructure] = useState<StructureSubType>(null);
@@ -537,6 +786,11 @@ export const SentencesPage: React.FC<SentencesPageProps> = ({
   const [compoundComplexMerged, setCompoundComplexMerged] = useState(true);
   const [detectiveHintOpen, setDetectiveHintOpen] = useState(false);
 
+  // Scoped staggered pulses (Length/Structure/Purpose on root; 4 sub-nodes under Structure; 6 cards under Purpose)
+  const branchPulse = useStaggeredPulse(activeBranch === null);
+  const subnodePulse = useStaggeredPulse(activeBranch === 'structure' && activeStructure === null);
+  const purposePulse = useStaggeredPulse(activeBranch === 'purpose' && activePurpose === null);
+
   // Dynamic SVG Schematic Connectors
   const canvasRef = useRef<HTMLDivElement | null>(null);
   const rootNodeRef = useRef<HTMLDivElement | null>(null);
@@ -551,6 +805,15 @@ export const SentencesPage: React.FC<SentencesPageProps> = ({
   const compoundNodeRef = useRef<HTMLButtonElement | null>(null);
   const complexNodeRef = useRef<HTMLButtonElement | null>(null);
   const compoundComplexNodeRef = useRef<HTMLButtonElement | null>(null);
+
+  const purposeCardRefs = useRef<Record<PurposeKey, HTMLButtonElement | null>>({
+    informative: null,
+    instructive: null,
+    persuasive: null,
+    descriptive: null,
+    interrogative: null,
+    subjunctive: null,
+  });
 
   // Compound gutter SVG arrow refs & path
   const compoundCardRef = useRef<HTMLDivElement | null>(null);
@@ -570,10 +833,16 @@ export const SentencesPage: React.FC<SentencesPageProps> = ({
   }, []);
 
   const handleSelectBranch = (branch: Exclude<RootBranch, null>) => {
+    branchPulse.cancel();
     setActiveBranch((prev) => (prev === branch ? null : branch));
     setActiveLength(null);
     setLengthTagsVisible(false);
     setActiveStructure(null);
+    setActivePurpose(null);
+    setPurposePlaying(false);
+    setFactVsOpinionMode('fact');
+    setPersuasiveDrawerOpen(false);
+    setDescriptiveDrawerOpen(false);
     setSimpleVariant(null);
     setSimpleBreakdownOpen(false);
     setCompoundSplit(false);
@@ -596,6 +865,7 @@ export const SentencesPage: React.FC<SentencesPageProps> = ({
   };
 
   const handleSelectStructure = (sub: Exclude<StructureSubType, null>) => {
+    subnodePulse.cancel();
     setActiveStructure((prev) => (prev === sub ? null : sub));
     setDetectiveHintOpen(false);
     if (sub === 'simple') {
@@ -617,11 +887,31 @@ export const SentencesPage: React.FC<SentencesPageProps> = ({
     }
   };
 
+  const handleSelectPurpose = (key: PurposeKey) => {
+    purposePulse.cancel();
+    setActivePurpose((prev) => (prev === key ? null : key));
+    setPurposePlaying(false);
+    setFactVsOpinionMode('fact');
+    setPersuasiveDrawerOpen(false);
+    setDescriptiveDrawerOpen(false);
+    onUpdateTopicStatus(
+      'grammatical-techniques',
+      'Practising',
+      'Sentences — Exploring Purpose',
+      '/grammatical-techniques/sentences'
+    );
+  };
+
   const handleReset = () => {
     setActiveBranch(null);
     setActiveLength(null);
     setLengthTagsVisible(false);
     setActiveStructure(null);
+    setActivePurpose(null);
+    setPurposePlaying(false);
+    setFactVsOpinionMode('fact');
+    setPersuasiveDrawerOpen(false);
+    setDescriptiveDrawerOpen(false);
     setSimpleVariant(null);
     setSimpleBreakdownOpen(false);
     setCompoundSplit(false);
@@ -685,8 +975,7 @@ export const SentencesPage: React.FC<SentencesPageProps> = ({
       rootEl,
       purposeNodeRef.current,
       activeBranch === 'purpose',
-      activeBranch !== null && activeBranch !== 'purpose',
-      true
+      activeBranch !== null && activeBranch !== 'purpose'
     );
 
     // Branch A: Length -> Short / Long
@@ -737,6 +1026,95 @@ export const SentencesPage: React.FC<SentencesPageProps> = ({
         activeStructure === 'compound_complex',
         activeStructure !== null && activeStructure !== 'compound_complex'
       );
+    }
+
+    // Branch C: Purpose -> 6 Purpose cards (Row 1 direct curves + Row 2 gutter-routed paths on desktop)
+    if (activeBranch === 'purpose' && purposeNodeRef.current) {
+      const pTop = purposeNodeRef.current.getBoundingClientRect();
+      const px = pTop.left + pTop.width / 2 - box.left;
+      const py = pTop.bottom - box.top;
+
+      const infoEl = purposeCardRefs.current.informative;
+      const instEl = purposeCardRefs.current.instructive;
+      const persEl = purposeCardRefs.current.persuasive;
+      const descEl = purposeCardRefs.current.descriptive;
+      const intrEl = purposeCardRefs.current.interrogative;
+      const subjEl = purposeCardRefs.current.subjunctive;
+
+      connectNodes(
+        'prp-informative',
+        purposeNodeRef.current,
+        infoEl,
+        activePurpose === 'informative',
+        activePurpose !== null && activePurpose !== 'informative'
+      );
+      connectNodes(
+        'prp-instructive',
+        purposeNodeRef.current,
+        instEl,
+        activePurpose === 'instructive',
+        activePurpose !== null && activePurpose !== 'instructive'
+      );
+      connectNodes(
+        'prp-persuasive',
+        purposeNodeRef.current,
+        persEl,
+        activePurpose === 'persuasive',
+        activePurpose !== null && activePurpose !== 'persuasive'
+      );
+
+      if (infoEl && instEl && persEl && descEl && intrEl && subjEl) {
+        const r1 = infoEl.getBoundingClientRect();
+        const r2 = instEl.getBoundingClientRect();
+        const r3 = persEl.getBoundingClientRect();
+        const dBox = descEl.getBoundingClientRect();
+        const iBox = intrEl.getBoundingClientRect();
+        const sBox = subjEl.getBoundingClientRect();
+
+        const isThreeCols = Math.abs(r1.top - r3.top) < 8 && dBox.top > r1.bottom + 8;
+        if (isThreeCols) {
+          const trunkY = py + 12;
+          const row2ApproachY = dBox.top - box.top - 14;
+          const gLeft = Math.max(10, r1.left - box.left - 14);
+          const gMid1 = (r1.right + r2.left) / 2 - box.left;
+          const gMid2 = (r2.right + r3.left) / 2 - box.left;
+
+          const pushGutterRoute = (
+            id: string,
+            key: PurposeKey,
+            gutterX: number,
+            targetBox: DOMRect
+          ) => {
+            const tx = targetBox.left + targetBox.width / 2 - box.left;
+            const ty = targetBox.top - box.top - 2;
+            const r = 8;
+            const dir = tx >= gutterX ? 1 : -1;
+            const pathD =
+              `M ${px} ${py} L ${px} ${trunkY - r} Q ${px} ${trunkY}, ${px - r} ${trunkY} ` +
+              `L ${gutterX + r} ${trunkY} Q ${gutterX} ${trunkY}, ${gutterX} ${trunkY + r} ` +
+              `L ${gutterX} ${row2ApproachY - r} Q ${gutterX} ${row2ApproachY}, ${
+                gutterX + dir * r
+              } ${row2ApproachY} L ${tx - dir * r} ${row2ApproachY} Q ${tx} ${row2ApproachY}, ${tx} ${
+                row2ApproachY + r
+              } L ${tx} ${ty}`;
+
+            nextLines.push({
+              id,
+              x1: px,
+              y1: py,
+              x2: tx,
+              y2: ty,
+              active: activePurpose === key,
+              dimmed: activePurpose !== null && activePurpose !== key,
+              pathD,
+            });
+          };
+
+          pushGutterRoute('prp-descriptive', 'descriptive', gLeft, dBox);
+          pushGutterRoute('prp-interrogative', 'interrogative', gMid1, iBox);
+          pushGutterRoute('prp-subjunctive', 'subjunctive', gMid2, sBox);
+        }
+      }
     }
 
     setLines(nextLines);
@@ -812,6 +1190,10 @@ export const SentencesPage: React.FC<SentencesPageProps> = ({
     activeFanboys,
     compoundSplit,
     bridgeCalloutOpen,
+    activePurpose,
+    factVsOpinionMode,
+    persuasiveDrawerOpen,
+    descriptiveDrawerOpen,
   ]);
 
   const shortTags = ['clarity', 'emotional effect', 'dramatic effect', 'pace'];
@@ -893,7 +1275,9 @@ export const SentencesPage: React.FC<SentencesPageProps> = ({
 
             {lines.map((line) => {
               const midY = (line.y1 + line.y2) / 2;
-              const d = `M ${line.x1} ${line.y1} C ${line.x1} ${midY}, ${line.x2} ${midY}, ${line.x2} ${line.y2}`;
+              const d =
+                line.pathD ??
+                `M ${line.x1} ${line.y1} C ${line.x1} ${midY}, ${line.x2} ${midY}, ${line.x2} ${line.y2}`;
               return (
                 <path
                   key={line.id}
@@ -928,7 +1312,9 @@ export const SentencesPage: React.FC<SentencesPageProps> = ({
               aria-selected={activeBranch === 'length'}
               className={`schematic-node ${activeBranch === 'length' ? 'active' : ''} ${
                 activeBranch !== null && activeBranch !== 'length' ? 'dimmed' : ''
-              }`}
+              } ${branchPulse.active ? 'sub-node-stagger-pulse' : ''}`}
+              style={branchPulse.active ? { animationDelay: '0ms' } : undefined}
+              onFocus={branchPulse.cancel}
               onClick={() => handleSelectBranch('length')}
             >
               <span className="node-kicker">Branch A</span>
@@ -943,7 +1329,9 @@ export const SentencesPage: React.FC<SentencesPageProps> = ({
               aria-selected={activeBranch === 'structure'}
               className={`schematic-node ${activeBranch === 'structure' ? 'active' : ''} ${
                 activeBranch !== null && activeBranch !== 'structure' ? 'dimmed' : ''
-              }`}
+              } ${branchPulse.active ? 'sub-node-stagger-pulse' : ''}`}
+              style={branchPulse.active ? { animationDelay: '180ms' } : undefined}
+              onFocus={branchPulse.cancel}
               onClick={() => handleSelectBranch('structure')}
             >
               <span className="node-kicker">Branch B</span>
@@ -956,16 +1344,16 @@ export const SentencesPage: React.FC<SentencesPageProps> = ({
               type="button"
               role="tab"
               aria-selected={activeBranch === 'purpose'}
-              className={`schematic-node placeholder-node ${
-                activeBranch === 'purpose' ? 'active' : ''
-              } ${activeBranch !== null && activeBranch !== 'purpose' ? 'dimmed' : ''}`}
+              className={`schematic-node ${activeBranch === 'purpose' ? 'active' : ''} ${
+                activeBranch !== null && activeBranch !== 'purpose' ? 'dimmed' : ''
+              } ${branchPulse.active ? 'sub-node-stagger-pulse' : ''}`}
+              style={branchPulse.active ? { animationDelay: '360ms' } : undefined}
+              onFocus={branchPulse.cancel}
               onClick={() => handleSelectBranch('purpose')}
             >
               <span className="node-kicker">Branch C</span>
               <strong>Purpose</strong>
-              <span className="pill pill-amber" style={{ marginTop: 4 }}>
-                Coming soon
-              </span>
+              <span className="node-sub">Why sentences exist</span>
             </button>
           </div>
 
@@ -978,17 +1366,256 @@ export const SentencesPage: React.FC<SentencesPageProps> = ({
           )}
 
           {/* ===================================================== */}
-          {/* BRANCH C: PURPOSE (INLINE PLACEHOLDER CARD)           */}
+          {/* BRANCH C: SENTENCE PURPOSE                            */}
           {/* ===================================================== */}
-          {activeBranch === 'purpose' && (
-            <div className="schematic-detail-card reveal-card" role="region" aria-label="Sentence Purpose">
-              <span className="pill pill-amber">Sentence Purpose · Placeholder</span>
-              <h2 className="schematic-card-title">Coming soon</h2>
-              <p className="schematic-card-copy">
-                Coming soon — declarative, interrogative, imperative, exclamatory
-              </p>
-            </div>
-          )}
+          {activeBranch === 'purpose' && (() => {
+            const activeMeta = activePurpose ? PURPOSE_DATA[activePurpose] : null;
+            return (
+              <div className="schematic-subbranch" aria-label="Sentence Purpose schematic">
+                {/* 6 Purpose Cards (3x2 Desktop Grid) with inline Vertical Sub-node Reveal */}
+                <div className="schematic-tier sub-tier purpose-grid-tier">
+                  {PURPOSE_ORDER.map((key, idx) => {
+                    const item = PURPOSE_DATA[key];
+                    const isSelected = activePurpose === key;
+                    const isDimmed = activePurpose !== null && !isSelected;
+                    return (
+                      <div key={key} className="purpose-cell">
+                        <button
+                          ref={(el) => {
+                            purposeCardRefs.current[key] = el;
+                          }}
+                          type="button"
+                          className={`schematic-node sub-node ${isSelected ? 'active' : ''} ${
+                            isDimmed ? 'dimmed' : ''
+                          } ${purposePulse.active ? 'sub-node-stagger-pulse' : ''}`}
+                          style={
+                            purposePulse.active
+                              ? { animationDelay: `${idx * 140}ms` }
+                              : undefined
+                          }
+                          onFocus={purposePulse.cancel}
+                          onClick={() => handleSelectPurpose(key)}
+                        >
+                          <span className="node-kicker">Intent {idx + 1}</span>
+                          <strong>{item.title}</strong>
+                          <span className="node-sub">{item.subtitle}</span>
+                        </button>
+
+                        {/* Sub-node directly beneath Informative, Instructive, Descriptive when selected */}
+                        {isSelected && item.subNodeLabel && (
+                          <div className="purpose-subnode-drop reveal-card" aria-label={`${item.subNodeLabel} sentence form`}>
+                            <svg width="16" height="24" viewBox="0 0 16 24" aria-hidden="true">
+                              <line x1="8" y1="0" x2="8" y2="18" stroke="#FBBF24" strokeWidth="2.2" />
+                              <path d="M3,15 L8,23 L13,15 Z" fill="#FBBF24" />
+                            </svg>
+                            <div className="purpose-subnode-badge">
+                              <span className="node-kicker">Form</span>
+                              <strong>{item.subNodeLabel}</strong>
+                            </div>
+                          </div>
+                        )}
+                      </div>
+                    );
+                  })}
+                </div>
+
+                {/* Lean Interactive Breakdown Card */}
+                {activeMeta && (
+                  <div
+                    className="schematic-detail-card reveal-card"
+                    role="region"
+                    aria-label={`${activeMeta.title} breakdown`}
+                  >
+                    <div className="detail-card-head purpose-detail-head">
+                      <div className="purpose-head-pills">
+                        <span className="pill pill-amber">
+                          {activeMeta.title}
+                          {activeMeta.subNodeLabel ? ` → ${activeMeta.subNodeLabel}` : ''}
+                        </span>
+                        <span className="sv-formula-chip">{activeMeta.patternBadge}</span>
+                        <button
+                          type="button"
+                          className={`subnode-pill-btn formula-play-btn ${
+                            purposePlaying ? 'active' : ''
+                          }`}
+                          onClick={() => {
+                            setPurposePlaying(true);
+                            setPurposePlayKey((k) => k + 1);
+                          }}
+                          aria-label={`Play ${activeMeta.title} sentence analysis`}
+                        >
+                          <Play size={12} fill="currentColor" />
+                          <span>Play</span>
+                        </button>
+                      </div>
+
+                      {activeMeta.overlapTag && (
+                        <span className="pill pill-purple">{activeMeta.overlapTag}</span>
+                      )}
+                    </div>
+
+                    <p className="schematic-card-copy" style={{ marginBottom: 12 }}>
+                      {activeMeta.rule}
+                    </p>
+
+                    {/* Highlighted Example Stage */}
+                    <div className="purpose-example-stage">
+                      <p
+                        key={`${activeMeta.key}-${purposePlayKey}`}
+                        className={`cmp-clause-text purpose-tokens-row ${
+                          purposePlaying ? 'prp-seq-play' : ''
+                        }`}
+                      >
+                        {activeMeta.tokens.map((tok, i) => {
+                          if (!tok.role || !tok.tag) {
+                            return <React.Fragment key={i}>{tok.text}</React.Fragment>;
+                          }
+                          const accent = PURPOSE_TOKEN_COLOR[tok.role];
+                          const isImplied = tok.role === 'impliedSubj';
+                          return (
+                            <span
+                              key={i}
+                              className={`prp-tok ${isImplied ? 'prp-tok-implied' : ''} ${
+                                purposePlaying ? `prp-step-${tok.step ?? 1}` : ''
+                              }`}
+                              style={{ '--prp-color': accent } as React.CSSProperties}
+                            >
+                              {tok.text}
+                              <span
+                                className={`prp-drop ${
+                                  tok.tier === 2 ? 'prp-tier-2' : 'prp-tier-1'
+                                }`}
+                                aria-hidden="true"
+                              >
+                                <svg
+                                  width="10"
+                                  height={tok.tier === 2 ? 36 : 14}
+                                  viewBox={tok.tier === 2 ? '0 0 10 36' : '0 0 10 14'}
+                                >
+                                  <line
+                                    x1="5"
+                                    y1="0"
+                                    x2="5"
+                                    y2={tok.tier === 2 ? 30 : 9}
+                                    stroke={accent}
+                                    strokeWidth="1.8"
+                                  />
+                                  <path
+                                    d={
+                                      tok.tier === 2
+                                        ? 'M2,28 L5,34 L8,28 Z'
+                                        : 'M2,8 L5,13 L8,8 Z'
+                                    }
+                                    fill={accent}
+                                  />
+                                </svg>
+                                <span className={`prp-tag nowrap ${tok.role === 'subjVerb' ? 'prp-tag-right' : ''}`}>
+                                  {tok.tag}
+                                </span>
+                              </span>
+                            </span>
+                          );
+                        })}
+                      </p>
+                    </div>
+
+                    {/* Card-specific Interactive Extras */}
+                    {activeMeta.key === 'informative' && (
+                      <div className="purpose-extra-row">
+                        <div className="subnode-toggle-row" style={{ marginTop: 0 }}>
+                          <button
+                            type="button"
+                            className={`subnode-pill-btn ${factVsOpinionMode === 'fact' ? 'active' : ''}`}
+                            onClick={() => setFactVsOpinionMode('fact')}
+                          >
+                            Fact (Declarative)
+                          </button>
+                          <button
+                            type="button"
+                            className={`subnode-pill-btn ${factVsOpinionMode === 'opinion' ? 'active' : ''}`}
+                            onClick={() => setFactVsOpinionMode('opinion')}
+                          >
+                            Fact vs. Opinion
+                          </button>
+                        </div>
+
+                        {factVsOpinionMode === 'opinion' && (
+                          <div className="clause-demo-box reveal-card" style={{ marginTop: 10 }}>
+                            <span className="clause-tag">Opinion (Personal Judgment)</span>
+                            <p className="clause-sentence-lg">
+                              &ldquo;I think schools should ban mobile phones completely.&rdquo;
+                            </p>
+                            <p className="sv-exam-bridge" style={{ marginTop: 6 }}>
+                              Signals personal belief (&ldquo;I think&rdquo;, &ldquo;should&rdquo;) rather
+                              than a verifiable fact.
+                            </p>
+                          </div>
+                        )}
+                      </div>
+                    )}
+
+                    {activeMeta.key === 'persuasive' && (
+                      <div className="purpose-extra-row">
+                        <button
+                          type="button"
+                          className={`subnode-pill-btn ${persuasiveDrawerOpen ? 'active' : ''}`}
+                          aria-expanded={persuasiveDrawerOpen}
+                          onClick={() => setPersuasiveDrawerOpen((o) => !o)}
+                        >
+                          <Sparkles size={13} />
+                          <span>Persuasive Devices</span>
+                        </button>
+
+                        {persuasiveDrawerOpen && (
+                          <div className="persuasive-devices-drawer reveal-card">
+                            <div className="persuasive-devices-grid">
+                              {PERSUASIVE_DEVICES.map((d) => (
+                                <div key={d.name} className="persuasive-device-item">
+                                  <strong>{d.name}</strong>
+                                  <span>{d.hint}</span>
+                                </div>
+                              ))}
+                            </div>
+                          </div>
+                        )}
+                      </div>
+                    )}
+
+                    {activeMeta.key === 'descriptive' && (
+                      <div className="purpose-extra-row">
+                        <div className="descriptive-actions-row">
+                          <button
+                            type="button"
+                            className={`subnode-pill-btn ${descriptiveDrawerOpen ? 'active' : ''}`}
+                            aria-expanded={descriptiveDrawerOpen}
+                            onClick={() => setDescriptiveDrawerOpen((o) => !o)}
+                          >
+                            <Sparkles size={13} />
+                            <span>Descriptive Devices</span>
+                          </button>
+
+                          <Link to="/cauldron" className="btn btn-primary cauldron-play-game-btn">
+                            <FlaskConical size={16} />
+                            <span>Play a game</span>
+                          </Link>
+                        </div>
+
+                        {descriptiveDrawerOpen && (
+                          <div className="stagger-tags-row reveal-card" style={{ marginTop: 10, marginBottom: 0 }}>
+                            {DESCRIPTIVE_DEVICES.map((dev) => (
+                              <span key={dev} className="pill pill-purple">
+                                {dev}
+                              </span>
+                            ))}
+                          </div>
+                        )}
+                      </div>
+                    )}
+                  </div>
+                )}
+              </div>
+            );
+          })()}
 
           {/* ===================================================== */}
           {/* BRANCH A: SENTENCE LENGTH                             */}
@@ -1093,7 +1720,9 @@ export const SentencesPage: React.FC<SentencesPageProps> = ({
                   type="button"
                   className={`schematic-node sub-node ${activeStructure === 'simple' ? 'active' : ''} ${
                     activeStructure !== null && activeStructure !== 'simple' ? 'dimmed' : ''
-                  }`}
+                  } ${subnodePulse.active ? 'sub-node-stagger-pulse' : ''}`}
+                  style={subnodePulse.active ? { animationDelay: '0ms' } : undefined}
+                  onFocus={subnodePulse.cancel}
                   onClick={() => handleSelectStructure('simple')}
                 >
                   <span className="node-kicker">Type 1</span>
@@ -1106,7 +1735,9 @@ export const SentencesPage: React.FC<SentencesPageProps> = ({
                   type="button"
                   className={`schematic-node sub-node ${activeStructure === 'compound' ? 'active' : ''} ${
                     activeStructure !== null && activeStructure !== 'compound' ? 'dimmed' : ''
-                  }`}
+                  } ${subnodePulse.active ? 'sub-node-stagger-pulse' : ''}`}
+                  style={subnodePulse.active ? { animationDelay: '180ms' } : undefined}
+                  onFocus={subnodePulse.cancel}
                   onClick={() => handleSelectStructure('compound')}
                 >
                   <span className="node-kicker">Type 2</span>
@@ -1119,7 +1750,9 @@ export const SentencesPage: React.FC<SentencesPageProps> = ({
                   type="button"
                   className={`schematic-node sub-node ${activeStructure === 'complex' ? 'active' : ''} ${
                     activeStructure !== null && activeStructure !== 'complex' ? 'dimmed' : ''
-                  }`}
+                  } ${subnodePulse.active ? 'sub-node-stagger-pulse' : ''}`}
+                  style={subnodePulse.active ? { animationDelay: '360ms' } : undefined}
+                  onFocus={subnodePulse.cancel}
                   onClick={() => handleSelectStructure('complex')}
                 >
                   <span className="node-kicker">Type 3</span>
@@ -1136,7 +1769,9 @@ export const SentencesPage: React.FC<SentencesPageProps> = ({
                     activeStructure !== null && activeStructure !== 'compound_complex'
                       ? 'dimmed'
                       : ''
-                  }`}
+                  } ${subnodePulse.active ? 'sub-node-stagger-pulse' : ''}`}
+                  style={subnodePulse.active ? { animationDelay: '540ms' } : undefined}
+                  onFocus={subnodePulse.cancel}
                   onClick={() => handleSelectStructure('compound_complex')}
                 >
                   <span className="node-kicker">Type 4</span>
@@ -1196,10 +1831,21 @@ export const SentencesPage: React.FC<SentencesPageProps> = ({
                         focus/direction and takes one predicate. Structurally, it has a subject (or
                         a compound subject) and a verb.
                       </p>
-                      <p className="sv-formula-line">
-                        <span className="sv-formula-label">Formula:</span>{' '}
+                      <div className="sv-formula-line">
+                        <span className="sv-formula-label">Formula:</span>
                         <strong className="sv-formula-chip">S + V</strong>
-                      </p>
+                        <button
+                          type="button"
+                          className={`subnode-pill-btn formula-play-btn ${
+                            simpleBreakdownOpen ? 'active' : ''
+                          }`}
+                          aria-expanded={simpleBreakdownOpen}
+                          onClick={() => setSimpleBreakdownOpen((o) => !o)}
+                        >
+                          <Play size={12} fill="currentColor" />
+                          <span>Play</span>
+                        </button>
+                      </div>
                       <p className="sv-exam-bridge">
                         It expresses one complete thought (one independent clause), forming the
                         building block for compound and complex sentences.
@@ -1219,17 +1865,6 @@ export const SentencesPage: React.FC<SentencesPageProps> = ({
                           onClick={() => setSimpleVariant((v) => (v === 'long' ? null : 'long'))}
                         >
                           Long Simple
-                        </button>
-                        <button
-                          type="button"
-                          className={`subnode-pill-btn breakdown-toggle-btn ${
-                            simpleBreakdownOpen ? 'active' : ''
-                          }`}
-                          aria-expanded={simpleBreakdownOpen}
-                          onClick={() => setSimpleBreakdownOpen((o) => !o)}
-                        >
-                          <GitBranch size={14} />
-                          <span>Check breakdown</span>
                         </button>
                       </div>
 
@@ -1709,7 +2344,7 @@ export const SentencesPage: React.FC<SentencesPageProps> = ({
                               setComplexAnimKey((k) => k + 1);
                             }}
                           >
-                            Dependent Front Order
+                            Dependent First
                           </button>
                           <button
                             type="button"
@@ -1719,7 +2354,7 @@ export const SentencesPage: React.FC<SentencesPageProps> = ({
                               setComplexAnimKey((k) => k + 1);
                             }}
                           >
-                            Back Order
+                            Independent First
                           </button>
                         </div>
 
@@ -1744,10 +2379,10 @@ export const SentencesPage: React.FC<SentencesPageProps> = ({
                             <p className="cmp-clause-text cpx-annotated-row">
                               <span className="cpx-subord-anchor">
                                 <span className="subord-circle">[{subEntry.frontWord}]</span>
-                                <span className="cpx-drop cpx-subord-drop" aria-hidden="true">
-                                  <svg width="10" height="14" viewBox="0 0 10 14">
-                                    <line x1="5" y1="0" x2="5" y2="9" stroke="#FBBF24" strokeWidth="1.8" />
-                                    <path d="M2,8 L5,13 L8,8 Z" fill="#FBBF24" />
+                                <span className="cpx-drop cpx-drop-tier2 cpx-subord-drop" aria-hidden="true">
+                                  <svg width="10" height="36" viewBox="0 0 10 36">
+                                    <line x1="5" y1="0" x2="5" y2="30" stroke="#FBBF24" strokeWidth="1.8" />
+                                    <path d="M2,28 L5,34 L8,28 Z" fill="#FBBF24" />
                                   </svg>
                                   <span className="cpx-subord-label">
                                     subordinating
@@ -1756,13 +2391,13 @@ export const SentencesPage: React.FC<SentencesPageProps> = ({
                                   </span>
                                 </span>
                               </span>{' '}
-                              <span>{subEntry.depBodyFront}</span>
+                              {renderClauseTokens(subEntry.depBodyTokens, 1)}
                               <span className="cpx-comma-anchor">
                                 <span className="cpx-comma-tok">,</span>
-                                <span className="cpx-drop cpx-comma-drop" aria-hidden="true">
-                                  <svg width="10" height="14" viewBox="0 0 10 14">
-                                    <line x1="5" y1="0" x2="5" y2="9" stroke="#34D399" strokeWidth="1.8" />
-                                    <path d="M2,8 L5,13 L8,8 Z" fill="#34D399" />
+                                <span className="cpx-drop cpx-drop-tier2 cpx-comma-drop" aria-hidden="true">
+                                  <svg width="10" height="36" viewBox="0 0 10 36">
+                                    <line x1="5" y1="0" x2="5" y2="30" stroke="#34D399" strokeWidth="1.8" />
+                                    <path d="M2,28 L5,34 L8,28 Z" fill="#34D399" />
                                   </svg>
                                   <span className="cpx-comma-label nowrap">(comma)</span>
                                 </span>
@@ -1775,7 +2410,7 @@ export const SentencesPage: React.FC<SentencesPageProps> = ({
                               type="button"
                               className="cpx-swap-btn"
                               onClick={toggleOrder}
-                              aria-label="Swap clause order to Back Order"
+                              aria-label="Swap clause order to Independent First"
                               title="Click to swap clauses"
                             >
                               <ArrowLeftRight size={16} />
@@ -1785,7 +2420,9 @@ export const SentencesPage: React.FC<SentencesPageProps> = ({
 
                           <div className="clause-block independent cpx-card-2">
                             <span className="clause-badge">Independent Clause</span>
-                            <p className="cmp-clause-text cpx-plain-row">{subEntry.indepFront}</p>
+                            <p className="cmp-clause-text cpx-annotated-row">
+                              {renderClauseTokens(subEntry.indepFrontTokens, 2)}
+                            </p>
                           </div>
                         </>
                       ) : (
@@ -1793,13 +2430,13 @@ export const SentencesPage: React.FC<SentencesPageProps> = ({
                           <div className="clause-block independent cpx-card-1">
                             <span className="clause-badge">Independent Clause</span>
                             <p className="cmp-clause-text cpx-annotated-row cpx-indep-back-row">
-                              <span>{subEntry.indepBack}</span>
+                              {renderClauseTokens(subEntry.indepBackTokens, 1)}
                               <span className="cpx-nocomma-anchor">
                                 <span className="cpx-nocomma-dash" aria-hidden="true">&empty;</span>
-                                <span className="cpx-drop cpx-nocomma-drop" aria-hidden="true">
-                                  <svg width="10" height="14" viewBox="0 0 10 14">
-                                    <line x1="5" y1="0" x2="5" y2="9" stroke="#94A3B8" strokeWidth="1.8" />
-                                    <path d="M2,8 L5,13 L8,8 Z" fill="#94A3B8" />
+                                <span className="cpx-drop cpx-drop-tier2 cpx-nocomma-drop" aria-hidden="true">
+                                  <svg width="10" height="36" viewBox="0 0 10 36">
+                                    <line x1="5" y1="0" x2="5" y2="30" stroke="#94A3B8" strokeWidth="1.8" />
+                                    <path d="M2,28 L5,34 L8,28 Z" fill="#94A3B8" />
                                   </svg>
                                   <span className="cpx-nocomma-label nowrap">(no comma)</span>
                                 </span>
@@ -1812,7 +2449,7 @@ export const SentencesPage: React.FC<SentencesPageProps> = ({
                               type="button"
                               className="cpx-swap-btn"
                               onClick={toggleOrder}
-                              aria-label="Swap clause order to Dependent Front Order"
+                              aria-label="Swap clause order to Dependent First"
                               title="Click to swap clauses"
                             >
                               <ArrowLeftRight size={16} />
@@ -1825,10 +2462,10 @@ export const SentencesPage: React.FC<SentencesPageProps> = ({
                             <p className="cmp-clause-text cpx-annotated-row">
                               <span className="cpx-subord-anchor">
                                 <span className="subord-circle">[{subEntry.backWord}]</span>
-                                <span className="cpx-drop cpx-subord-drop" aria-hidden="true">
-                                  <svg width="10" height="14" viewBox="0 0 10 14">
-                                    <line x1="5" y1="0" x2="5" y2="9" stroke="#FBBF24" strokeWidth="1.8" />
-                                    <path d="M2,8 L5,13 L8,8 Z" fill="#FBBF24" />
+                                <span className="cpx-drop cpx-drop-tier2 cpx-subord-drop" aria-hidden="true">
+                                  <svg width="10" height="36" viewBox="0 0 10 36">
+                                    <line x1="5" y1="0" x2="5" y2="30" stroke="#FBBF24" strokeWidth="1.8" />
+                                    <path d="M2,28 L5,34 L8,28 Z" fill="#FBBF24" />
                                   </svg>
                                   <span className="cpx-subord-label">
                                     subordinating
@@ -1837,7 +2474,8 @@ export const SentencesPage: React.FC<SentencesPageProps> = ({
                                   </span>
                                 </span>
                               </span>{' '}
-                              <span>{subEntry.depBodyBack}</span>
+                              {renderClauseTokens(subEntry.depBodyTokens, 2)}
+                              <span>.</span>
                             </p>
                           </div>
                         </>

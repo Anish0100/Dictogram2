@@ -11,6 +11,7 @@ import { MetaphorPage } from './pages/MetaphorPage';
 import { SimilePage } from './pages/SimilePage';
 import { PersonificationPage } from './pages/PersonificationPage';
 import { SentencesPage } from './pages/SentencesPage';
+import { DescriptiveCauldronPage } from './pages/DescriptiveCauldronPage';
 import { PracticeHubPage } from './pages/PracticeHubPage';
 import { CheckpointSelectPage } from './pages/CheckpointSelectPage';
 import { CheckpointTestPage } from './pages/CheckpointTestPage';
@@ -187,6 +188,33 @@ export const App: React.FC = () => {
               element={
                 <SentencesPage
                   progress={progress}
+                  onMarkSeen={handleMarkTopicSeen}
+                  onUpdateTopicStatus={handleUpdateTopicStatus}
+                />
+              }
+            />
+            <Route
+              path="/cauldron"
+              element={
+                <DescriptiveCauldronPage
+                  onMarkSeen={handleMarkTopicSeen}
+                  onUpdateTopicStatus={handleUpdateTopicStatus}
+                />
+              }
+            />
+            <Route
+              path="/descriptive-cauldron"
+              element={
+                <DescriptiveCauldronPage
+                  onMarkSeen={handleMarkTopicSeen}
+                  onUpdateTopicStatus={handleUpdateTopicStatus}
+                />
+              }
+            />
+            <Route
+              path="/grammatical-techniques/sentences/cauldron"
+              element={
+                <DescriptiveCauldronPage
                   onMarkSeen={handleMarkTopicSeen}
                   onUpdateTopicStatus={handleUpdateTopicStatus}
                 />
